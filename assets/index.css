@@ -1904,3 +1904,22 @@ body {
     }
 }
 
+.msg-keywords {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #d1d5db;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a237e;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.msg-keywords strong {
+    font-weight: 800;
+}
+
+.keywords-text {
+    font-weight: 700;
+    margin-top: 4px;
+}
