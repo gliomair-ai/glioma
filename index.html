@@ -1326,7 +1326,7 @@
                     body: new URLSearchParams({
                         action: "loadchats",
                         email: email,
-                        GliomaId: GliomaId
+                        congressId: GliomaId
                     })
                 });
 
@@ -1888,7 +1888,7 @@
              userData:
                fullName, university, fieldstudy, degree, researchInterest
         */
-        async function getAIResponse(question, user, Glioma) {
+        async function getAIResponse_old2(question, user, Glioma) {
             try {
                 const response = await fetch(ASK_Glioma_API_URL, {
                     method: 'POST',
@@ -1939,6 +1939,73 @@
 
                 return 'خطا در دریافت پاسخ از سیستم هوش مصنوعی: ' +
                     error.message;
+            }
+        }
+
+
+        async function getAIResponse(question, user, Glioma) {
+
+            try {
+
+                if (!ASK_Glioma_API_URL) {
+                    throw new Error("ASK_Glioma_API_URL is not configured.");
+                }
+
+                const response = await fetch(ASK_Glioma_API_URL, {
+                    method: 'POST',
+
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+
+                    body: new URLSearchParams({
+                        action: 'requestrag',
+                        question: question,
+                        user: JSON.stringify(user || {}),
+                        curGlioma: JSON.stringify(Glioma || {})
+                    })
+                });
+
+                const text = await response.text();
+
+                if (!response.ok) {
+                    throw new Error(
+                        `HTTP ${response.status}: ${text.substring(0, 300)}`
+                    );
+                }
+
+                if (!text.trim().startsWith("{")) {
+                    throw new Error(
+                        "Server did not return JSON: " +
+                        text.substring(0, 300)
+                    );
+                }
+
+                const result = JSON.parse(text);
+
+                if (result.success !== true) {
+                    throw new Error(
+                        result.error || "Model API Error"
+                    );
+                }
+
+                if (!result.requestId || !result.answer) {
+                    throw new Error(
+                        "Invalid API response: requestId or answer is missing."
+                    );
+                }
+
+                return {
+                    requestId: result.requestId,
+                    answer: result.answer
+                };
+
+            } catch (error) {
+
+                console.error('Model API Error:', error);
+                showChatError(error.message);
+
+                throw error;
             }
         }
 
