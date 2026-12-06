@@ -2914,11 +2914,23 @@
 
         function openContributeModal() {
 
-            window.open(
-                CONTRIBUTE_API_URL,
-                '_blank',
-                'noopener,noreferrer'
-            );
+            /*
+            const key = `GliomaMessages_ghfreza@gmail.com_1`;
+            localStorage.removeItem(key);
+            return
+            */
+            const currentUser = getCurrentUser();
+            if (!currentUser) {
+                showToastMessage("Please login first!");
+                return;
+            }
+            // باز کردن داشبورد
+            const GliomaPage = window.open('contribute.html', '_blank');
+            if (!GliomaPage) {
+                //alert('لطفاً باز شدن پنجره‌های popup را در مرورگر خود مجاز کنید.');
+                window.location.href = 'contribute.html';
+            }
+
 
         }
 
