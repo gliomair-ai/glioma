@@ -1433,7 +1433,7 @@
                     }
                 }
 
-                References = await apiRequest('listAllReferences');
+                References = await apiRequest('listAllCongresses');
                 if (!Array.isArray(References)) {
                     References = [];
                 }
@@ -1463,7 +1463,7 @@
         ================================================================ */
         async function loadUserReferences() {
             try {
-                const result = await apiRequest('listUserReferences', { userid: USER_ID });
+                const result = await apiRequest('listUserCongresses', { userid: USER_ID });
                 if (!Array.isArray(result)) return;
                 savedCongressIds = new Set(result.map(item => String(item.congressid)));
                 selectedCongressIds = new Set(savedCongressIds);
@@ -1754,7 +1754,7 @@
 
                 if (ischangeed_References === true) {
                     //console.log('Congress selection changed. Updating server...');
-                    const result = await apiRequest('saveUserReferences', {
+                    const result = await apiRequest('saveUserCongresses', {
                         userid: USER_ID,
                         congressIds: congressIds
                     });
