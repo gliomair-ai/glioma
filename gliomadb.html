@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Select Congresses | ConfSync</title>
+    <title>Select References | ConfSync</title>
     <link rel="stylesheet" href="assets/congress.css">
     <script src="js/config.js"></script>
     <style>
@@ -1215,8 +1215,8 @@
             <div class="title-group">
                 <span class="icon">📋</span>
                 <div>
-                    <h1>Select Congresses</h1>
-                    <span class="subtitle">Choose your preferred congresses</span>
+                    <h1>Select References</h1>
+                    <span class="subtitle">Choose your preferred References</span>
                 </div>
             </div>
 
@@ -1253,7 +1253,7 @@
             <div class="filter-row filter-row-second">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="searchInput" placeholder="Search congresses..." autocomplete="off">
+                    <input type="text" id="searchInput" placeholder="Search References..." autocomplete="off">
                 </div>
             </div>
         </div>
@@ -1287,7 +1287,7 @@
                 <!-- Empty -->
                 <div class="state-container" id="emptyState">
                     <span class="state-icon">📭</span>
-                    <div class="state-title" id="emptyTitle">No congresses found</div>
+                    <div class="state-title" id="emptyTitle">No References found</div>
                     <div class="state-desc" id="emptyMessage">Please select a year</div>
                 </div>
 
@@ -1337,17 +1337,17 @@
            CONFIG
         ================================================================ */
         const CONGRESS_API_URL = CONFIG.CONGRESS_API_URL;
-        let ischangeed_congresses = false;
+        let ischangeed_References = false;
 
         const USER_ID = 'TEST_USER_1';
-        const SESSION_KEY = 'confsync_session';
-        const CHATS_KEY = 'confsync_chats_';
+        const SESSION_KEY = 'glioma_session';
+        const CHATS_KEY = 'glioma_chats_';
 
         /* ================================================================
            STATE
         ================================================================ */
-        let congresses = [];
-        let filteredCongresses = [];
+        let References = [];
+        let filteredReferences = [];
         let selectedCongressIds = new Set();
         let savedCongressIds = new Set();
         let isSaving = false;
@@ -1394,37 +1394,37 @@
         }
 
         /* ================================================================
-           LOAD ALL CONGRESSES
+           LOAD ALL References
         ================================================================ */
         function UpdatedCongress() {
-            localStorage.removeItem('allCongresses');
-            loadAllCongresses();
-            ischangeed_congresses = true;
+            localStorage.removeItem('allReferences');
+            loadAllReferences();
+            ischangeed_References = true;
         }
 
-        async function loadAllCongresses() {
+        async function loadAllReferences() {
             showLoading();
             try {
-                const storedData = localStorage.getItem('allCongresses');
+                const storedData = localStorage.getItem('allReferences');
                 if (storedData) {
                     try {
-                        const localCongresses = JSON.parse(storedData);
-                        if (Array.isArray(localCongresses) && localCongresses.length > 0) {
-                            congresses = localCongresses;
+                        const localReferences = JSON.parse(storedData);
+                        if (Array.isArray(localReferences) && localReferences.length > 0) {
+                            References = localReferences;
                             buildYearList();
                             const currentUser = getCurrentUser();
                             if (currentUser && currentUser.email) {
-                                await loadUserCongressesFromLocalStorage(currentUser);
+                                await loadUserReferencesFromLocalStorage(currentUser);
                             }
                             hideLoading();
-                            if (congresses.length > 0) {
-                                const years = [...new Set(congresses.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
+                            if (References.length > 0) {
+                                const years = [...new Set(References.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
                                 if (years.length > 0) {
                                     yearSelect.value = years[0];
                                     filterByYear();
                                 }
                                 updateSelectedCount();
-                                //console.log('✅ Loaded all congresses from localStorage successfully');
+                                //console.log('✅ Loaded all References from localStorage successfully');
                                 return;
                             }
                         }
@@ -1433,22 +1433,22 @@
                     }
                 }
 
-                congresses = await apiRequest('listAllCongresses');
-                if (!Array.isArray(congresses)) {
-                    congresses = [];
+                References = await apiRequest('listAllReferences');
+                if (!Array.isArray(References)) {
+                    References = [];
                 }
-                if (congresses.length > 0) {
-                    localStorage.setItem('allCongresses', JSON.stringify(congresses));
-                    //console.log('✅ All congresses saved to localStorage');
+                if (References.length > 0) {
+                    localStorage.setItem('allReferences', JSON.stringify(References));
+                    //console.log('✅ All References saved to localStorage');
                 }
                 buildYearList();
                 const currentUser = getCurrentUser();
                 if (currentUser && currentUser.email) {
-                    await loadUserCongresses();
+                    await loadUserReferences();
                 }
                 hideLoading();
-                if (congresses.length === 0) {
-                    showEmpty('No congresses registered in the system');
+                if (References.length === 0) {
+                    showEmpty('No References registered in the system');
                     return;
                 }
                 showEmpty('Please select a year');
@@ -1459,47 +1459,47 @@
         }
 
         /* ================================================================
-           LOAD USER CONGRESSES
+           LOAD USER References
         ================================================================ */
-        async function loadUserCongresses() {
+        async function loadUserReferences() {
             try {
-                const result = await apiRequest('listUserCongresses', { userid: USER_ID });
+                const result = await apiRequest('listUserReferences', { userid: USER_ID });
                 if (!Array.isArray(result)) return;
                 savedCongressIds = new Set(result.map(item => String(item.congressid)));
                 selectedCongressIds = new Set(savedCongressIds);
                 updateSelectedCount();
             } catch (error) {
-                console.warn('Could not load user congresses:', error);
+                console.warn('Could not load user References:', error);
             }
         }
 
-        function loadAllCongresses_FromLocalStorage() {
+        function loadAllReferences_FromLocalStorage() {
             const currentUser = getCurrentUser();
             if (!currentUser || !currentUser.email) {
                 //console.log('User not logged in');
                 showEmpty('Please login first');
                 return false;
             }
-            const storedData = localStorage.getItem('allCongresses');
+            const storedData = localStorage.getItem('allReferences');
             let congressList = [];
             try {
                 congressList = storedData ? JSON.parse(storedData) : [];
-                //console.log('Loaded congresses from localStorage:', congressList);
+                //console.log('Loaded References from localStorage:', congressList);
             } catch (error) {
                 console.error('Error parsing congress data from localStorage:', error);
                 congressList = [];
             }
             if (!Array.isArray(congressList) || congressList.length === 0) {
-                showEmpty('No congresses found in localStorage');
+                showEmpty('No References found in localStorage');
                 return false;
             }
-            congresses = congressList;
+            References = congressList;
             buildYearList();
-            loadUserCongressesFromLocalStorage(currentUser);
+            loadUserReferencesFromLocalStorage(currentUser);
             hideLoading();
-            //console.log(`✅ ${congresses.length} congress(es) loaded from localStorage`);
-            if (congresses.length > 0) {
-                const years = [...new Set(congresses.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
+            //console.log(`✅ ${References.length} congress(es) loaded from localStorage`);
+            if (References.length > 0) {
+                const years = [...new Set(References.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
                 if (years.length > 0) {
                     yearSelect.value = years[0];
                     filterByYear();
@@ -1508,7 +1508,7 @@
             return true;
         }
 
-        function loadUserCongressesFromLocalStorage(user) {
+        function loadUserReferencesFromLocalStorage(user) {
             try {
                 const storedIds = localStorage.getItem(`selectedCongressIds_${user.email}`);
                 if (storedIds) {
@@ -1519,7 +1519,7 @@
                     //console.log('Loaded user congress IDs from localStorage:', ids);
                 }
             } catch (error) {
-                console.warn('Could not load user congresses from localStorage:', error);
+                console.warn('Could not load user References from localStorage:', error);
             }
         }
 
@@ -1528,7 +1528,7 @@
         ================================================================ */
         function buildYearList() {
             const years = [...new Set(
-                congresses
+                References
                     .map(congress => String(congress.yearFa || '').trim())
                     .filter(year => year !== '')
             )];
@@ -1553,33 +1553,33 @@
             const year = yearSelect.value;
             searchInput.value = '';
             if (!year) {
-                filteredCongresses = [];
+                filteredReferences = [];
                 showEmpty('Please select a year');
                 return;
             }
-            filteredCongresses = congresses.filter(function (congress) {
+            filteredReferences = References.filter(function (congress) {
                 return String(congress.yearFa || '').trim() === String(year).trim();
             });
-            renderCongresses(filteredCongresses);
+            renderReferences(filteredReferences);
         }
 
         /* ================================================================
            SEARCH
         ================================================================ */
-        function filterCongresses() {
+        function filterReferences() {
             const year = yearSelect.value;
             if (!year) {
                 showEmpty('Please select a year first');
                 return;
             }
             const query = searchInput.value.trim().toLowerCase();
-            const yearCongresses = congresses.filter(function (congress) {
+            const yearReferences = References.filter(function (congress) {
                 return String(congress.yearFa || '').trim() === String(year).trim();
             });
             if (!query) {
-                filteredCongresses = [...yearCongresses];
+                filteredReferences = [...yearReferences];
             } else {
-                filteredCongresses = yearCongresses.filter(function (congress) {
+                filteredReferences = yearReferences.filter(function (congress) {
                     return (
                         String(congress.groupname || '').toLowerCase().includes(query) ||
                         String(congress.nameFa || '').toLowerCase().includes(query) ||
@@ -1591,13 +1591,13 @@
                     );
                 });
             }
-            renderCongresses(filteredCongresses);
+            renderReferences(filteredReferences);
         }
 
         /* ================================================================
            RENDER
         ================================================================ */
-        function renderCongresses(data) {
+        function renderReferences(data) {
             const list = Array.isArray(data) ? data : [];
             tableBody.innerHTML = '';
             updateResultCount(list.length);
@@ -1672,7 +1672,7 @@
            SELECTION
         ================================================================ */
         function handleSelection(congressId, selected) {
-            ischangeed_congresses = true;
+            ischangeed_References = true;
             const id = String(congressId);
             if (selected) {
                 selectedCongressIds.add(id);
@@ -1752,9 +1752,9 @@
             try {
                 const congressIds = Array.from(selectedCongressIds).map(id => String(id));
 
-                if (ischangeed_congresses === true) {
+                if (ischangeed_References === true) {
                     //console.log('Congress selection changed. Updating server...');
-                    const result = await apiRequest('saveUserCongresses', {
+                    const result = await apiRequest('saveUserReferences', {
                         userid: USER_ID,
                         congressIds: congressIds
                     });
@@ -1762,10 +1762,10 @@
                     savedCongressIds = new Set(congressIds);
                     selectedCongressIds = new Set(savedCongressIds);
                     updateSelectedCount();
-                    ischangeed_congresses = false;
+                    ischangeed_References = false;
                 }
 
-                const selectedCongressList = congresses
+                const selectedCongressList = References
                     .filter(congress => selectedCongressIds.has(String(congress.id)))
                     .map(congress => ({
                         id: String(congress.id),
@@ -1784,7 +1784,7 @@
                 localStorage.setItem(`selectedCongressList_${currentUser.email}`, JSON.stringify(selectedCongressList));
                 localStorage.setItem('statusfocuse', 'renderCongressHistory');
 
-                showSaveMessageTiming('Congresses saved successfully.', 'success');
+                showSaveMessageTiming('References saved successfully.', 'success');
                 //console.log('Saved Congress IDs:', congressIds);
                 //console.log('Saved Congress List:', selectedCongressList);
                 backToHome();
@@ -1806,7 +1806,7 @@
             selectedCongressIds = new Set(savedCongressIds);
             updateSelectedCount();
             if (yearSelect.value) {
-                filterCongresses();
+                filterReferences();
             } else {
                 showEmpty('Please select a year');
             }
@@ -1866,7 +1866,7 @@
             selectAllContainer.style.display = 'none';
             emptyState.style.display = 'flex';
             emptyTitle.textContent = 'No results found';
-            emptyMessage.textContent = message || 'No congresses found';
+            emptyMessage.textContent = message || 'No References found';
             updateResultCount(0);
             selectAll.checked = false;
             selectAll.indeterminate = false;
@@ -1886,7 +1886,7 @@
            EVENTS
         ================================================================ */
         yearSelect.addEventListener('change', filterByYear);
-        searchInput.addEventListener('input', filterCongresses);
+        searchInput.addEventListener('input', filterReferences);
         selectAll.addEventListener('change', toggleSelectAll);
         saveButton.addEventListener('click', saveSelection);
         saveButtonTop.addEventListener('click', saveSelection);
@@ -1903,7 +1903,7 @@
                     try {
                         const congressList = JSON.parse(storedData);
                         if (Array.isArray(congressList) && congressList.length > 0) {
-                            loadAllCongresses_FromLocalStorage();
+                            loadAllReferences_FromLocalStorage();
                             return;
                         }
                     } catch (error) {
@@ -1911,7 +1911,7 @@
                     }
                 }
             }
-            loadAllCongresses();
+            loadAllReferences();
         }
 
         document.addEventListener('DOMContentLoaded', function () {
@@ -1924,7 +1924,7 @@
         window.getSelectedCongressIds = function () {
             return Array.from(selectedCongressIds);
         };
-        window.loadAllCongresses = loadAllCongresses;
+        window.loadAllReferences = loadAllReferences;
         window.filterByYear = filterByYear;
         window.saveSelection = saveSelection;
         window.cancelSelection = cancelSelection;
