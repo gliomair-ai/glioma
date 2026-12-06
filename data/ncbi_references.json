@@ -1,0 +1,2172 @@
+[
+  {
+    "id": "GSE254874",
+    "title": "Multidimensional analysis of patient-matched primary and recurrent glioblastoma identifies microglial FCGR1A (CD64) and other FCGRs as contributors of tumor recurrence [NS_IO_360_v1.0]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254874"
+  },
+  {
+    "id": "GSE254873",
+    "title": "Multidimensional analysis of patient-matched primary and recurrent glioblastoma identifies microglial FCGR1A (CD64) and other FCGRs as contributors of tumor recurrence [NS_Hs_NeuroInflam_v1.0]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254873"
+  },
+  {
+    "id": "GSE279426",
+    "title": "Expression data from glioblastoma derived xenograft and original glioblastoma tumors",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279426"
+  },
+  {
+    "id": "GSE231595",
+    "title": "Short-term gene expression changes induced by malformin C in NCH421k patient-derived glioblastoma stem-like cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231595"
+  },
+  {
+    "id": "GSE239486",
+    "title": "On the effects of 30 GHz sinusoidal wave exposure on glioblastoma organoids",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE239486"
+  },
+  {
+    "id": "GSE268563",
+    "title": "Combined inhibition of EZH2 and CDK4/6 perturbs endoplasmic reticulum-mitochondrial 1 homeostasis and increases antitumor activity against glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268563"
+  },
+  {
+    "id": "GSE248601",
+    "title": "Insights into selective action of microsecond pulsed electric fields on healthy and cancer stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248601"
+  },
+  {
+    "id": "GSE253400",
+    "title": "Phenotypic Plasticity upon GSC Differentiation",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253400"
+  },
+  {
+    "id": "GSE249289",
+    "title": "Gene expression profiles of glioblastoma tumorspheres cultured in diverse platforms",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249289"
+  },
+  {
+    "id": "GSE220543",
+    "title": "Molecular and functional profiling of chemotolerant cells unveils nucleoside metabolism-dependent vulnerabilities in medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220543"
+  },
+  {
+    "id": "GSE232148",
+    "title": "Class I HDAC inhibition reduces DNA damage repair capacity of MYC-amplified medulloblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232148"
+  },
+  {
+    "id": "GSE214832",
+    "title": "HeberFERON distinctively targets Cell Cycle in the glioblastoma-derived cell line U-87MG",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214832"
+  },
+  {
+    "id": "GSE225191",
+    "title": "Transcriptomic analysis to identify  genes associated with chloroquine-mediated radiosensitization of glioblastoma stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225191"
+  },
+  {
+    "id": "GSE226700",
+    "title": "Collagen VI sustains cell stemness and chemotherapy resistance in glioblastoma.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226700"
+  },
+  {
+    "id": "GSE226976",
+    "title": "Combined oncolytic adenovirus DNX-2401 and anti-PD-checkpoint inhibitor pembrolizumab for recurrent glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226976"
+  },
+  {
+    "id": "GSE220748",
+    "title": "HDACi and PLK1i synergize in MYC-amplified MB",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220748"
+  },
+  {
+    "id": "GSE39144",
+    "title": "Expression data of human induced pluripotent stem cells (hiPSCs), human embryonic stem cells (hESCs) and those differentiated cells.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39144"
+  },
+  {
+    "id": "GSE213592",
+    "title": "Expression data from U251 RSK1 Knockout and RSK2 Knockout cell lines",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213592"
+  },
+  {
+    "id": "GSE209547",
+    "title": "Expression data from human glioma tissues and corresponding adjacent non-tumor tissues",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE209547"
+  },
+  {
+    "id": "GSE179924",
+    "title": "Identification of Homoharringtonine as a potent inhibitor of glioblastoma cell proliferation and migration.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179924"
+  },
+  {
+    "id": "GSE199759",
+    "title": "Integrative analysis of expression profile in the glioma-related epilepsy",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199759"
+  },
+  {
+    "id": "GSE145699",
+    "title": "Lactic Acid as an Epigenetic Metabolite in Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145699"
+  },
+  {
+    "id": "GSE137902",
+    "title": "Expression data from isolated endothelial cells from glioblastoma and normal brain cultured as monolayer on gelatin and on Matrigel",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137902"
+  },
+  {
+    "id": "GSE202221",
+    "title": "Expression data of Glioma Stem Cells sorted for CD133 and PDPN expression",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202221"
+  },
+  {
+    "id": "GSE202043",
+    "title": "Integrative Genomic Analysis of Medulloblastoma Identiﬁes a Molecular Subgroup That Drives Poor Clinical Outcome",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202043",
+    "original_title": "Integrative Genomic Analysis of Medulloblastoma Identiï¬es a Molecular Subgroup That Drives Poor Clinical Outcome"
+  },
+  {
+    "id": "GSE201583",
+    "title": "Predicting Relapse in Patients With Medulloblastoma by Integrating Evidence From Clinical and Genomic Feature",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201583"
+  },
+  {
+    "id": "GSE191126",
+    "title": "Histone deacetylase inhibitors impair glioblastoma cell motility and proliferation",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191126"
+  },
+  {
+    "id": "GSE195506",
+    "title": "Effects of Ultra-short Pulsed Electric Fields exposure on Glioblastoma Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195506"
+  },
+  {
+    "id": "GSE127941",
+    "title": "EZHIP / CXorf67 mimics oncohistones to inhibit PRC2 in PFA ependymoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127941"
+  },
+  {
+    "id": "GSE188894",
+    "title": "A synergistic interaction between HDAC- and PARP inhibitors in childhood tumors with chromothripsis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188894"
+  },
+  {
+    "id": "GSE188256",
+    "title": "Expression data from human glioma tissues and corresponding adjacent non-tumor tissues",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188256"
+  },
+  {
+    "id": "GSE175700",
+    "title": "Identification of indoleamine 2, 3-dioxygenase 1 (IDO1) regulated genes in human glioblastoma cell line U87",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175700"
+  },
+  {
+    "id": "GSE183772",
+    "title": "Novel Thyrointegrin αvβ3 antagonist (fp-PMT) with potent affinity in the treatment of cancer",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183772",
+    "original_title": "Novel Thyrointegrin Î±vÎ²3 antagonist (fp-PMT) with potent affinity in the treatment of cancer"
+  },
+  {
+    "id": "GSE162986",
+    "title": "Microarray analysis of U87 Glioblastoma Multiforme cell line exposed to proton irradiation during acute hypoxia.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162986"
+  },
+  {
+    "id": "GSE159385",
+    "title": "Gene expression changes in medulloblastoma due to Myc overexpression and Mitotic inhibition with AZD1152 Aurora Kinase  B Inhibitior",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159385"
+  },
+  {
+    "id": "GSE168457",
+    "title": "Radiation-induced gliomas represent H3-/IDH-wild type pediatric gliomas with recurrent PDGFRA amplification and loss of CDKN2A/B.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168457"
+  },
+  {
+    "id": "GSE106784",
+    "title": "Whole genome gene microarray for diffuse gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106784"
+  },
+  {
+    "id": "GSE153908",
+    "title": "Azathioprine Antagonizes Aberrantly Elevated Lipid Metabolism and Induces Apoptosis in Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153908"
+  },
+  {
+    "id": "GSE153441",
+    "title": "Combination of CBL0137 and Panobinostat in DIPG",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153441"
+  },
+  {
+    "id": "GSE133153",
+    "title": "Analyzing the Effect of the K27M Mutation in Histone H3.3 on Gene Expression in Pluripotent Stem Cells and Neural Stem Cells.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133153"
+  },
+  {
+    "id": "GSE161352",
+    "title": "Identification of LINC00152 target genes in comparison in A172 and U87 glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161352"
+  },
+  {
+    "id": "GSE45117",
+    "title": "Hypoxia and oxygenation induce a metabolic switch between the pentose phosphate pathway and glycolysis in glioma stem-like cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45117"
+  },
+  {
+    "id": "GSE149216",
+    "title": "Neuro-condition media of mesenchymal stem cells (MSCs) inhibited the proliferation and pluripotency of glioma stem cells,",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149216"
+  },
+  {
+    "id": "GSE160437",
+    "title": "Piwil1 Regulates Glioma Stem Cell Maintenance and Glioblastoma Progression",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160437"
+  },
+  {
+    "id": "GSE159609",
+    "title": "A novel patient stratification strategy to enhance the therapeutic efficacy of dasatinib in glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159609"
+  },
+  {
+    "id": "GSE159605",
+    "title": "A novel patient stratification strategy to enhance the therapeutic efficacy of dasatinib in glioblastoma [Agilent]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159605"
+  },
+  {
+    "id": "GSE134711",
+    "title": "Irradiation of healthy brain alters expression of genes involved in cell motility and invasiveness of glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134711"
+  },
+  {
+    "id": "GSE159000",
+    "title": "Gene expression profiles of non-recurrent human glioblastoma tumorspheres",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159000"
+  },
+  {
+    "id": "GSE104724",
+    "title": "Expression data and methylation analysis of IDH1 mutant and wild-type high grade gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104724"
+  },
+  {
+    "id": "GSE104722",
+    "title": "Expression Data human IDH1 mutant and wild-type high grade gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104722"
+  },
+  {
+    "id": "GSE133471",
+    "title": "Transcriptional effects of YAP/TAZ depletion in astrocytes, gliomaspheres, and glioblastoma cell lines",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133471"
+  },
+  {
+    "id": "GSE151345",
+    "title": "Functional precision medicine identifies new therapeutic candidates for medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151345"
+  },
+  {
+    "id": "GSE151343",
+    "title": "Functional precision medicine identifies new therapeutic candidates for medulloblastoma (expression dataset)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151343"
+  },
+  {
+    "id": "GSE157608",
+    "title": "Cytoplasmic mRNA and Heavy polysome-associated mRNAs from U251 Cells treated with Control or eIF3e siRNAs",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157608"
+  },
+  {
+    "id": "GSE153489",
+    "title": "Cerebral immune cells in the Interleukin-33 (IL-33) driven tumor microenvironment",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153489"
+  },
+  {
+    "id": "GSE149910",
+    "title": "Gene expression profile of IL4I1 knockout CAS-1 glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149910"
+  },
+  {
+    "id": "GSE129978",
+    "title": "AHR activation in glioblastoma cells and gene expression analysis of T cells in TCL1-AT mice.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129978"
+  },
+  {
+    "id": "GSE129977",
+    "title": "AHR activation in glioblastoma cells [IL4I1_shAHR_U87]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129977",
+    "original_title": "AHR activation in glioblastoma cellsÂ [IL4I1_shAHR_U87]"
+  },
+  {
+    "id": "GSE129976",
+    "title": "AHR activation in glioblastoma cells [I3P_HPP_PP_U87_U87]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129976",
+    "original_title": "AHR activation in glioblastoma cellsÂ [I3P_HPP_PP_U87_U87]"
+  },
+  {
+    "id": "GSE129972",
+    "title": "AHR activation in glioblastoma cells [FICZ_KynA]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129972",
+    "original_title": "AHR activation in glioblastoma cellsÂ [FICZ_KynA]"
+  },
+  {
+    "id": "GSE125861",
+    "title": "Ependymoma subpopulation lineages underlie clinical classification and outcome (microarray data set)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125861"
+  },
+  {
+    "id": "GSE155247",
+    "title": "Development of gene expression signatures for glioblastoma stem-like cells infected with oncolytic virus",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155247"
+  },
+  {
+    "id": "GSE109857",
+    "title": "A model of molecular characteristics to classify WHO Grade III glioma patients",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109857"
+  },
+  {
+    "id": "GSE152160",
+    "title": "Expression data from \"A patient-derived cell atlas of glioblastoma informs precision targeting of the proteasome\" (Johansson et al, Cell Reports, 2020)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152160"
+  },
+  {
+    "id": "GSE134470",
+    "title": "Gene expression analysis reveals close resemblance between Glioblastoma (GBM) patient tumors and corresponding patient-derived orthotopic xenografts (PDOXs)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134470"
+  },
+  {
+    "id": "GSE146440",
+    "title": "Development of gene expression signatures for glioblastoma with circ2082 knock-down (KD)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146440"
+  },
+  {
+    "id": "GSE148540",
+    "title": "Culturing of Daoy cells in astrocyte conditioned media",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148540"
+  },
+  {
+    "id": "GSE136644",
+    "title": "POL and Z1031 Gene Expression_Final",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136644"
+  },
+  {
+    "id": "GSE130149",
+    "title": "High density foci in  IDH1-mutated diffuse low-grade gliomas in adults",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130149"
+  },
+  {
+    "id": "GSE140746",
+    "title": "Fractionated ionizing radiation evokes diverse patterns of long-term changes in gene expression and tumor-propagating capacity in human glioma stem cells.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140746"
+  },
+  {
+    "id": "GSE145128",
+    "title": "Rational targeting of dynamic tumor subclones in relapsing human glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145128"
+  },
+  {
+    "id": "GSE122428",
+    "title": "Gene expression changes induced by hypomethylating agent, Azacitidine (AZA) ; IDH1 inhibitor, BAY1436032 (BAY) and combination of BAY and AZA in sorted human (CD45+) cells from bone marrow of IDH1mut Patient derived Xenotransplantation mice model.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122428"
+  },
+  {
+    "id": "GSE138535",
+    "title": "Hypoxia and dimethyloxalylglycine (DMOG) downregulates tryptophan-2,3-dioxygenase (TDO2) expression in GBM cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138535"
+  },
+  {
+    "id": "GSE141789",
+    "title": "Gene expression changes in IDH mutant or IDH wildtype gliomas treated with All-trans Retinoic Acid",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141789"
+  },
+  {
+    "id": "GSE138890",
+    "title": "Genome-wide analysis upon ZBTB18 expression and/or CTBP2 silencing in Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138890"
+  },
+  {
+    "id": "GSE140145",
+    "title": "Effects of ALK inhibitory treatment with alectinib in glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140145"
+  },
+  {
+    "id": "GSE139380",
+    "title": "Aberrant expression of RSK1 characterizes high-grade gliomas with immune infiltration",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139380"
+  },
+  {
+    "id": "GSE138999",
+    "title": "mRNA and lncRNA profiling by array of astrocytic tumors",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138999"
+  },
+  {
+    "id": "GSE138402",
+    "title": "Differentially expressed noncoding RNAs as potential biomarkers for DIPG diagnosis and prognosis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138402"
+  },
+  {
+    "id": "GSE138236",
+    "title": "Expression data in TDEC obtained from irradiated GBM stem cell",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138236"
+  },
+  {
+    "id": "GSE137310",
+    "title": "Genome-wide analysis of GBM-derived brain tumor stem cells-like (BTSCs)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137310"
+  },
+  {
+    "id": "GSE134783",
+    "title": "Adverse prognosis of glioblastoma contacting the subventricular zone: biological correlates",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134783"
+  },
+  {
+    "id": "GSE124145",
+    "title": "Basic characteristics of glioma stem cell and human glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124145"
+  },
+  {
+    "id": "GSE122586",
+    "title": "Immune microenvironments differ in immune characteristics and outcome of glioblastoma multiforme",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122586"
+  },
+  {
+    "id": "GSE117905",
+    "title": "SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION 3-BASED GLIOMA PATIENT STRATIFICATION AND APPLICATION IN PRECISION ONCOLOGY",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117905"
+  },
+  {
+    "id": "GSE122404",
+    "title": "Neuronal differentiation and cell-cycle programs mediate response to BET-bromodomain inhibition in MYC-driven medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122404"
+  },
+  {
+    "id": "GSE131837",
+    "title": "Gene expression profiles of non-recurrent human glioblastoma tissues",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131837"
+  },
+  {
+    "id": "GSE130220",
+    "title": "Polysome profiling of a human glioblastoma reveals intratumoral heterogeneity",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130220"
+  },
+  {
+    "id": "GSE107850",
+    "title": "Expression based Intrinsic Glioma Subtypes are prognostic in low grade gliomas of the EORTC22033-26033 clinical trial.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107850"
+  },
+  {
+    "id": "GSE116520",
+    "title": "Transcriptome profiling reveals PDZ Binding Kinase as a novel biomarker in Peritumoural Brain Zone of Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116520"
+  },
+  {
+    "id": "GSE122498",
+    "title": "Gene expression data of glioblastoma patients from GAPVAC trial (Glioma Actively Personalized Vaccine Consortium)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122498"
+  },
+  {
+    "id": "GSE122285",
+    "title": "Symbiotic macrophage-glioma cell interactions in the tumor microenvironment reveal GBM therapeutic vulnerabilities",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122285"
+  },
+  {
+    "id": "GSE121718",
+    "title": "Glioblastoma epigenome profiling identifies SOX10 as a master regulator of molecular tumour subtype - cell line gene expression microarray data",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121718"
+  },
+  {
+    "id": "GSE118683",
+    "title": "Identification of a prognostic hypoxia- associated gene set in IDH1 mutant glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118683"
+  },
+  {
+    "id": "GSE103229",
+    "title": "mRNA, lncRNA and microRNA expression profiling in human brain glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103229"
+  },
+  {
+    "id": "GSE103227",
+    "title": "mRNA and lncRNA expression profiling in human brain glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103227"
+  },
+  {
+    "id": "GSE118792",
+    "title": "A reference collection of cell line and xenograft models of proneural, classical and mesenchymal GBM [xenograft]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118792"
+  },
+  {
+    "id": "GSE118791",
+    "title": "A reference collection of cell line and xenograft models of proneural, classical and mesenchymal GBM [tumor tissue]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118791"
+  },
+  {
+    "id": "GSE118790",
+    "title": "A reference collection of cell line and xenograft models of proneural, classical and mesenchymal GBM [cell line]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118790"
+  },
+  {
+    "id": "GSE100240",
+    "title": "Gene expression data from posterior fossa ependymomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100240"
+  },
+  {
+    "id": "GSE102886",
+    "title": "Histone H3.3K27M mutation activates multiple cancer/testis antigens",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102886"
+  },
+  {
+    "id": "GSE117423",
+    "title": "Global gene expression profile in human glioma tissue and adjacent normal tissue samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117423"
+  },
+  {
+    "id": "GSE80729",
+    "title": "Genome wide analysis of BCL3 mediated chemotherapy resistance",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80729"
+  },
+  {
+    "id": "GSE30730",
+    "title": "Argonaute-miRNA complexes reveal concerted action in disease related pathways of a human, glioblastoma cell line",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30730"
+  },
+  {
+    "id": "GSE116028",
+    "title": "Molecular subgroups of adult medulloblastoma: a long-term single-institution study",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116028"
+  },
+  {
+    "id": "GSE109401",
+    "title": "Proteogenomic Analysis of Medulloblastoma [gene expression microarray]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109401"
+  },
+  {
+    "id": "GSE98824",
+    "title": "BKM120 Treated PDX's",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98824"
+  },
+  {
+    "id": "GSE114915",
+    "title": "Podoplanin is a marker but no driver for malignant progression in glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114915"
+  },
+  {
+    "id": "GSE108474",
+    "title": "The REMBRANDT study – a large collection of genomic data from brain cancer patients [gene expression]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108474",
+    "original_title": "The REMBRANDT study â a large collection of genomic data from brain cancer patients [gene expression]"
+  },
+  {
+    "id": "GSE111260",
+    "title": "A multi-component view of the glioma transcriptome identifies unique immune infiltration patterns in primary glioblastomas and patients with inferior prognosis.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111260"
+  },
+  {
+    "id": "GSE108998",
+    "title": "Allopregnanolone alters the gene expression profile of human glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108998"
+  },
+  {
+    "id": "GSE102193",
+    "title": "The histone variant H3.3 G34W substitution in giant cell tumor of the bone link chromatin and RNA processing",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102193"
+  },
+  {
+    "id": "GSE101113",
+    "title": "Detailed Longitudinal Sampling of Glioma Stem Cells In Situ Reveals Chr7 Gain and Chr10 Loss As Repeated Events in Primary Tumor Formation and Recurrence (expression)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101113"
+  },
+  {
+    "id": "GSE104291",
+    "title": "Expression data from glioblastoma derived sphere lines, adherent cell lines and their original glioblastoma tumor",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104291"
+  },
+  {
+    "id": "GSE104267",
+    "title": "Predictive analysis of long non-coding RNA expression profiles in tumor and normal tissues from glioblastoma patients",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104267"
+  },
+  {
+    "id": "GSE90604",
+    "title": "Expression data from Glioblastoma Multiforme patient tumor samples, healthy brain tissue (partly from GBM patients) and NHA cell line and Human fetal astrocyte cell line",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90604"
+  },
+  {
+    "id": "GSE90598",
+    "title": "Gene Expression data from Glioblastoma Multiforme patient tumor samples, healthy brain tissue (partly from GBM patients) and NHA cell line and Human fetal astrocyte cell line",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90598"
+  },
+  {
+    "id": "GSE78703",
+    "title": "Pharmacological Targeting of a Metabolic Co-Dependency Pathway in Brain Cancers",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78703"
+  },
+  {
+    "id": "GSE85942",
+    "title": "Large-Scale Atlas of Mutant IDH1-Dependent Chromatin State Reprogramming, Reversibility, and Persistence",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85942"
+  },
+  {
+    "id": "GSE85939",
+    "title": "Large-Scale Atlas of Mutant IDH1-Dependent Chromatin State Reprogramming, Reversibility, and Persistence [expression microarray]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85939"
+  },
+  {
+    "id": "GSE89201",
+    "title": "Ultrasonic surgical aspirate is a reliable source for adult neural progenitor cells (aNPCs)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89201"
+  },
+  {
+    "id": "GSE54369",
+    "title": "Human male and female GBM cells stably transfected with shRNA targeting CDCA7L",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54369"
+  },
+  {
+    "id": "GSE87619",
+    "title": "Temporal gene expression of human-fetal and glioblastoma stem cell cultures under directed differentiation conditions",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87619"
+  },
+  {
+    "id": "GSE85218",
+    "title": "DNA methylation and gene expression profiling of primary medulloblastoma samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85218"
+  },
+  {
+    "id": "GSE85217",
+    "title": "Expression data from primary medulloblastoma samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85217"
+  },
+  {
+    "id": "GSE83301",
+    "title": "Gene expression profiling of 10 tumor samples from a GBM patient",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83301"
+  },
+  {
+    "id": "GSE83300",
+    "title": "Gene expression profiling of 50 glioblastoma multiforme tissue samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83300"
+  },
+  {
+    "id": "GSE98995",
+    "title": "Large-scale assessment of the gliomasphere model system",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98995"
+  },
+  {
+    "id": "GSE56937",
+    "title": "Genome-wide expression profiling after acute radiation doses in recurrent U87-MG cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56937"
+  },
+  {
+    "id": "GSE89501",
+    "title": "Gene expression analysis of different subtypes of GSCs upon miR-128 overexpression or downregulation and after knockdown of Polycomb components BMI1 and SUZ12",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89501"
+  },
+  {
+    "id": "GSE93204",
+    "title": "PD991 Gene Expression Arrays",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93204"
+  },
+  {
+    "id": "GSE79097",
+    "title": "Cell density effects on normal astrocytes and glioma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79097"
+  },
+  {
+    "id": "GSE76422",
+    "title": "Wnt5a Drives The State Transition To An Invasive Phenotype In Human Glioblastoma Cancer Stem Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76422"
+  },
+  {
+    "id": "GSE95684",
+    "title": "Analysis of Gene Expression in Medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95684"
+  },
+  {
+    "id": "GSE74187",
+    "title": "Sixty Glioblastoma Multiforme (GBM) samples obtained from surgical excision with OS and PFS",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74187"
+  },
+  {
+    "id": "GSE90886",
+    "title": "Expression data from glioblastoma tissue and normal brain tissue samples (from epilepsy surgery)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90886"
+  },
+  {
+    "id": "GSE84707",
+    "title": "Ultrasonic surgical aspirate is a reliable source for culturing glioblastoma stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84707"
+  },
+  {
+    "id": "GSE94349",
+    "title": "Molecular analyses reveal an inflammatory response in the solid component and cystic fluid of human adamantinomatous craniopharyngioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94349"
+  },
+  {
+    "id": "GSE85033",
+    "title": "A machine learning classifier trained on cancer transcriptomes detects NF1 inactivation signal in glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85033"
+  },
+  {
+    "id": "GSE88771",
+    "title": "Regulatory Role of SLFN5 in Type I Interferon Signaling",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE88771"
+  },
+  {
+    "id": "GSE91392",
+    "title": "Human expression data from Glioblastoma cell malignancy and drug sensitivity are affected by the cell of origin.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE91392"
+  },
+  {
+    "id": "GSE87411",
+    "title": "Z1031B Paired Gene Expression",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87411"
+  },
+  {
+    "id": "GSE82139",
+    "title": "Differences in transcriptomic profiles between glioblastoma-initiating cells (GICs) and non-GICs upon radiation treatment",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE82139"
+  },
+  {
+    "id": "GSE73120",
+    "title": "Genome-wide analysis of gene expression patterns by osteosarcoma tumor cells with different mtDNA genotypes",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73120"
+  },
+  {
+    "id": "GSE76018",
+    "title": "Migrating glioma cells express stem cell markers and give rise to new tumors upon xenografting",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76018"
+  },
+  {
+    "id": "GSE72927",
+    "title": "Functional Subclone Profiling for Prediction of Treatment-Induced Intratumor Population Shifts and Discovery of Rational Drug Combinations in Human Glioblastoma [expression]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72927"
+  },
+  {
+    "id": "GSE85615",
+    "title": "Epigenetic Activation of WNT5A Drives Glioblastoma Stem Cell Differentiation and Invasive Growth",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85615"
+  },
+  {
+    "id": "GSE79878",
+    "title": "Regulatory Landscape and Clinical Implication of MBD3 in Human Malignant Glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79878"
+  },
+  {
+    "id": "GSE83537",
+    "title": "Spatial transcriptome analysis reveals Notch pathway-associated prognostic markers in IDH1 wild-type glioblastoma involving the subventricular zone",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83537"
+  },
+  {
+    "id": "GSE86574",
+    "title": "Characterization of Two Novel Ependymoma Cell Lines with Chromosome 1q gain derived from Posterior Fossa Tumors of Childhood",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE86574"
+  },
+  {
+    "id": "GSE85697",
+    "title": "Regulation of nuclear gene expression by PK 11195, a ligand specific for the mitochondrial 18 kDa translocator protein (TSPO) (15, 30, and 45 minutes of exposure)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85697"
+  },
+  {
+    "id": "GSE84849",
+    "title": "Suppression of antitumor immunity by the oncometabolite 2-hydroxyglutarate",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84849"
+  },
+  {
+    "id": "GSE74571",
+    "title": "Serum Conditions Do Not Abolish The Tumorigenicity of Glioma Stem Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74571"
+  },
+  {
+    "id": "GSE71116",
+    "title": "Density Gradients Separate Dormant and Treatment-Resistant Human Glioblastoma Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71116"
+  },
+  {
+    "id": "GSE39292",
+    "title": "Oncogenic EGFR Represses the TET1 DNA Demethylase to Induce Silencing of Tumor Suppressors in Cancer Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39292"
+  },
+  {
+    "id": "GSE83294",
+    "title": "caArray_nelso-00262: Gene expression profiling of gliomas strongly predicts survival",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83294"
+  },
+  {
+    "id": "GSE83130",
+    "title": "caArray_meyer-00180: TCGA GBM: Analysis of Gene Expression for Glioblastoma Multiforme Using Affymetrix HT_HG-U133A (Broad)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83130"
+  },
+  {
+    "id": "GSE82009",
+    "title": "caArray_louis-00379: Gene Expression-based Classification of Malignant Gliomas Correlates Better with Survival than Histological Classification",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE82009"
+  },
+  {
+    "id": "GSE81934",
+    "title": "caArray_liu-00251: TCGA Analysis of RNA Expression for Glioblastoma Multiforme",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81934"
+  },
+  {
+    "id": "GSE79316",
+    "title": "Response to PI3K/mTOR dual inhibition in Glioma initiating cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79316"
+  },
+  {
+    "id": "GSE80968",
+    "title": "Genome-wide analysis of SNB19 and SHSY5Y cells with single or double knockdown of SDHD and CDKN1C or SLC22A18",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80968"
+  },
+  {
+    "id": "GSE76146",
+    "title": "Disulfiram when combined with copper enhances the therapeutic effects of temozolomide for the treatment of Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76146"
+  },
+  {
+    "id": "GSE76814",
+    "title": "ECT2 and AURKB Modulate Formation of Stress Granules Containing Transcripts from Diverse Cellular Pathways in Astrocytoma Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76814"
+  },
+  {
+    "id": "GSE76990",
+    "title": "Validation study: Response-predictive gene expression profiling of glioma progenitor cells in vitro",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76990"
+  },
+  {
+    "id": "GSE72865",
+    "title": "Anti-cancer agent ONC201 activates early ATF4/DR5 upregulation, and cell death associated with XIAP inhibition",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72865"
+  },
+  {
+    "id": "GSE74156",
+    "title": "An integrated systems biology approach identifies positive cofactor 4 as a pluripotency regulatory factor",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74156"
+  },
+  {
+    "id": "GSE73412",
+    "title": "Epigenetic Pattern on the Human Y Chromosome is Evolutionarily Conserved",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73412"
+  },
+  {
+    "id": "GSE73891",
+    "title": "RNA-seq analysis of FHS1-dependent genes in Fusarium graminearum Z-3639",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73891"
+  },
+  {
+    "id": "GSE73211",
+    "title": "Comparing isogenic pairs of hESC and hiPSC lines reveals genetic background and reprogramming method as primary sources of transcriptional variation",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73211"
+  },
+  {
+    "id": "GSE64667",
+    "title": "A molecular signature for MET-targeted therapy",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64667"
+  },
+  {
+    "id": "GSE67284",
+    "title": "Establishment of tractable human iPSC-based models for the study and targeting of glioma initiation (Expression)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67284"
+  },
+  {
+    "id": "GSE60706",
+    "title": "Knockdown of NAT12/NAA30 decreases glioblastoma stem cell growth and tumorigenicity by regulating hypoxia response, p-MTOR (Ser2448) and p53 pathway",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60706"
+  },
+  {
+    "id": "GSE51411",
+    "title": "ST3GAL1-Associated Transcriptomic Program in Glioblastoma Tumor Growth, Invasion, and Prognosis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51411"
+  },
+  {
+    "id": "GSE51395",
+    "title": "ST3GAL1-Associated Transcriptomic Program in Glioblastoma Tumor Growth, Invasion, and Prognosis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51395"
+  },
+  {
+    "id": "GSE51413",
+    "title": "ST3GAL1-Associated Transcriptomic Program in Glioblastoma Tumor Growth, Invasion, and Prognosis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51413"
+  },
+  {
+    "id": "GSE74462",
+    "title": "Expression profiling of primary glioma samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74462"
+  },
+  {
+    "id": "GSE76122",
+    "title": "Transcriptomic analysis of human neural progenitor cells differentiation into astrocytes",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76122"
+  },
+  {
+    "id": "GSE74931",
+    "title": "The impact of anaerobiosis on expression of the iron-responsive Fur and RyhB Regulons [ChIP-chip]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74931"
+  },
+  {
+    "id": "GSE74621",
+    "title": "ATRX is necessary for cellular senescence and represses HRAS to drive cells from quiescence into senescence",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74621"
+  },
+  {
+    "id": "GSE62153",
+    "title": "Implications of the heterogeneous gene expression traits in recurrent glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62153"
+  },
+  {
+    "id": "GSE74084",
+    "title": "Expression data from NSC11, 0923, and GBMJ1 polysome-bound RNA and total RNA",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74084"
+  },
+  {
+    "id": "GSE72204",
+    "title": "Preferential Iron Trafficking Characterizes Glioblastoma Stem-like Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72204"
+  },
+  {
+    "id": "GSE72203",
+    "title": "Gene Expression by array after Ferritin Knockdown in Preferential Iron Trafficking Characterizes Glioblastoma Stem-like Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72203"
+  },
+  {
+    "id": "GSE51062",
+    "title": "Expression data from human GBMs",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51062"
+  },
+  {
+    "id": "GSE66787",
+    "title": "Spinal Ependymoma Gene Expression Data",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66787"
+  },
+  {
+    "id": "GSE58923",
+    "title": "Aberrant differentiation of glioma stem cells: Implications for therapeutic targeting [Xenograph]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58923"
+  },
+  {
+    "id": "GSE58921",
+    "title": "Aberrant differentiation of glioma stem cells: Implications for therapeutic targeting (GSCs)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58921"
+  },
+  {
+    "id": "GSE72269",
+    "title": "Differentially Expressed LncRNAs Might be Controlling Signaling Pathways by Establishing Interactions with mRNAs and MicroRNAs in Pediatric Astrocytoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72269"
+  },
+  {
+    "id": "GSE72218",
+    "title": "Expression data from The human glioblastoma cell culture resource: validated cell models representing all molecular subtypes (transcript)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72218"
+  },
+  {
+    "id": "GSE72217",
+    "title": "Expression data from The human glioblastoma cell culture resource: validated cell models representing all molecular subtypes (exon)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72217"
+  },
+  {
+    "id": "GSE56752",
+    "title": "Human Cytomegalovirus in Glioblastoma Stemness--Results from Human, Mouse and HCMV DNA arrays",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56752"
+  },
+  {
+    "id": "GSE71769",
+    "title": "Alteration in global transcriptome after Notch inhibition with gamma-secretase inhibitor MRK003 in Glioblastoma Cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71769"
+  },
+  {
+    "id": "GSE71224",
+    "title": "Inhibition of 13-cis retinoic acid-induced gene expression of reactive-resistance genes by thalidomide in glioblastoma tumours in vivo",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71224"
+  },
+  {
+    "id": "GSE70231",
+    "title": "caArray_hanas-00078: Distinctive molecular profiles of high-grade and low-grade gliomas based on oligonucleotide microarray analysis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70231"
+  },
+  {
+    "id": "GSE53800",
+    "title": "Targeting PBK/TOPK decreases growth and survival of glioblastoma stem cells in vitro and attenuates tumor growth in vivo",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53800"
+  },
+  {
+    "id": "GSE57091",
+    "title": "Gene based expression changes in glioblastoma cells after downregulation of MPS1 kinase",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57091"
+  },
+  {
+    "id": "GSE68424",
+    "title": "Expression data from glioblastoma stem-like cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68424"
+  },
+  {
+    "id": "GSE68956",
+    "title": "caArray_golub-00460: Prediction of central nervous system embryonal tumour outcome based on gene expression",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68956"
+  },
+  {
+    "id": "GSE68950",
+    "title": "caArray_golub-00327: Sanger cell line Affymetrix gene expression project",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68950"
+  },
+  {
+    "id": "GSE68936",
+    "title": "caArray_golub-00299: Chemosensitivity prediction by transcriptional profiling",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68936"
+  },
+  {
+    "id": "GSE68928",
+    "title": "caArray_golub-00236: Multiclass cancer diagnosis using tumor gene expression signatures",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68928"
+  },
+  {
+    "id": "GSE68850",
+    "title": "caArray_gabri-00003: TCGA Analysis of RNA Expression for Glioblastoma Multiforme",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68850"
+  },
+  {
+    "id": "GSE68848",
+    "title": "caArray_fine-00037: Rembrandt_GeneExpression",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68848"
+  },
+  {
+    "id": "GSE68661",
+    "title": "caArray_EXP-485: TCGA Analysis of Gene Expression for Ovarian Serous Cystadenocarcinoma Using Affymetrix HT_HG-U133A",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68661"
+  },
+  {
+    "id": "GSE61374",
+    "title": "Expression data from cerebral tumors of WHO grade II and III",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61374"
+  },
+  {
+    "id": "GSE68015",
+    "title": "Identification of targets for rational pharmacological therapy in childhood craniopharyngioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68015"
+  },
+  {
+    "id": "GSE67851",
+    "title": "Expression data from AT/RTs, AT/RT-like tumors and medulloblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67851"
+  },
+  {
+    "id": "GSE67850",
+    "title": "Transcriptome analysis in medulloblastoma groups",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67850"
+  },
+  {
+    "id": "GSE59634",
+    "title": "Established glioma cell lines prove valuable models for tumour heterogeneity - mediated cellular response studies in vitro",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59634"
+  },
+  {
+    "id": "GSE61078",
+    "title": "Development of gene expression signatures for miR-340 overexpressing human glioma-initiating cells (GICs)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61078"
+  },
+  {
+    "id": "GSE63670",
+    "title": "Whole genome expression and DNA methylation analysis of matched primary-metastases medulloblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63670"
+  },
+  {
+    "id": "GSE63668",
+    "title": "Whole genome expression of matched primary-metastases medulloblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63668"
+  },
+  {
+    "id": "GSE52319",
+    "title": "Leukocyte gene expression variation as a function of chronic caregiving stress",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52319"
+  },
+  {
+    "id": "GSE67089",
+    "title": "Analysis of mRNA profiles distinguishes proneural (PN) glioma stem cells (GSC) from mesenchymal (Mes) GSCs",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67089"
+  },
+  {
+    "id": "GSE66354",
+    "title": "Investigation of the mechansim underlying the inflammatory phenotype in Group A ependymoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66354"
+  },
+  {
+    "id": "GSE28220",
+    "title": "Gene expression analyses of GSC11 cell in stem cell culture conditions or in differentiation conditions for 1, 3, or 7 days",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28220"
+  },
+  {
+    "id": "GSE54967",
+    "title": "Expression data from U87MG subclones",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54967"
+  },
+  {
+    "id": "GSE65626",
+    "title": "Expression data from glioblastoma tissue and matched adjacent normal tissue",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65626"
+  },
+  {
+    "id": "GSE46156",
+    "title": "MIF-CXCR4 as a novel axis for Mesenchymal Stem Cells recruitment to tumours in vivo.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46156"
+  },
+  {
+    "id": "GSE61178",
+    "title": "LN-308/U-138MG shVEGFR-2 knock-down analysis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61178"
+  },
+  {
+    "id": "GSE56517",
+    "title": "HOXA9 transcriptomic analysis in GBM cell lines (U87MG, U251 and primary GBML18) and in immortalized human astrocytes (hTERT/E6/E7)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56517"
+  },
+  {
+    "id": "GSE65363",
+    "title": "Expression data from U-87 human glioma cells with proficient and deficient NF-кB after treatment with temozolomide",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65363",
+    "original_title": "Expression data from U-87 human glioma cells with proficient and deficient NF-ÐºB after treatment with temozolomide"
+  },
+  {
+    "id": "GSE61002",
+    "title": "Differentiation of Mesenchymal Glioblastoma Multiform by Bexarotene",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61002"
+  },
+  {
+    "id": "GSE55541",
+    "title": "Human ESC-based modeling of pediatric gliomas by K27M mutation in histone H3.3 variant",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55541"
+  },
+  {
+    "id": "GSE63037",
+    "title": "Expression data from glioblastoma stem-like cells (GSCs) and astrocyte co-cultured GSCs",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63037"
+  },
+  {
+    "id": "GSE62600",
+    "title": "Gene expression analysis of human medulloblastoma and neural stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62600"
+  },
+  {
+    "id": "GSE51305",
+    "title": "Gene expression profiles of Sunitinib-treated but not untreated short-term serum-free cultures predict treatment response of human high-grade gliomas in vitro",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51305"
+  },
+  {
+    "id": "GSE51332",
+    "title": "miRNA expression profiles of peripheral monocytes and glioblastoma-infiltrating macrophages",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51332"
+  },
+  {
+    "id": "GSE61335",
+    "title": "AKT pathway genes define 5 prognostic subgroups in glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61335"
+  },
+  {
+    "id": "GSE60921",
+    "title": "mRNA expression signatures of human glioblastoma stem cell like cells after treatment with FG-3019, irradiation and FG-3019 + irradiation",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60921"
+  },
+  {
+    "id": "GSE60898",
+    "title": "Gene expression profiling of 151 pediatric low-grade gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60898"
+  },
+  {
+    "id": "GSE59497",
+    "title": "Pharmacologic inhibition of histone demethylation as a therapy for pediatric brainstem glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59497"
+  },
+  {
+    "id": "GSE58903",
+    "title": "DAOY human medulloblastoma cells stably expressing a tamoxifen inducible MXD3: Ethanol vs. Tamoxifen",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58903"
+  },
+  {
+    "id": "GSE58401",
+    "title": "Translational validation of personalized treatment strategy based on genetic characteristics of glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58401"
+  },
+  {
+    "id": "GSE58400",
+    "title": "Translational validation of personalized treatment strategy based on genetic characteristics of glioblastoma [xenograft]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58400"
+  },
+  {
+    "id": "GSE58399",
+    "title": "Translational validation of personalized treatment strategy based on genetic characteristics of glioblastoma [surgical samples]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58399"
+  },
+  {
+    "id": "GSE49243",
+    "title": "Gene expression data from medulloblastoma tumor samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49243"
+  },
+  {
+    "id": "GSE34989",
+    "title": "A high-throughput screen to study the role of stem cells in hemangioma tumor formation",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE34989"
+  },
+  {
+    "id": "GSE50774",
+    "title": "DNA methylation alteration and gene expression sigature in brainstem, thalamic, and supratentorial gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50774"
+  },
+  {
+    "id": "GSE49822",
+    "title": "Gene expression data of pHGG tumor samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49822"
+  },
+  {
+    "id": "GSE57083",
+    "title": "Expression data from AstraZeneca internal cell lines",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57083"
+  },
+  {
+    "id": "GSE39413",
+    "title": "Regulation of gene expressions in vivo by anti-VEGF and anti-Notch therapy [Mouse430_2]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39413"
+  },
+  {
+    "id": "GDS5678",
+    "title": null,
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS5678"
+  },
+  {
+    "id": "GSE53213",
+    "title": "Expression data from glioma cells exposed to interferon (IFN)-beta",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53213"
+  },
+  {
+    "id": "GSE50025",
+    "title": "Diffuse Intrinsic Pontine Glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50025"
+  },
+  {
+    "id": "GSE50021",
+    "title": "Illumina HT-12 expression array data for Diffuse Intrinsic Pontine Glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50021"
+  },
+  {
+    "id": "GSE53733",
+    "title": "Expression data from primary Glioblastoma in adults",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53733"
+  },
+  {
+    "id": "GDS5205",
+    "title": null,
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS5205"
+  },
+  {
+    "id": "GSE44099",
+    "title": "NAC, Tiron and Trolox impair GBM tumorigenic cell survival by mechanisms independent from antioxidant activity",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE44099"
+  },
+  {
+    "id": "GSE55137",
+    "title": "Comparing the samples with and without RNA amplification",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55137"
+  },
+  {
+    "id": "GSE53717",
+    "title": "Identification of Molecular Pathways Facilitating Glioma Cell Invasion In Situ",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53717"
+  },
+  {
+    "id": "GSE54004",
+    "title": "Gene expression data from malignant gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54004"
+  },
+  {
+    "id": "GSE40904",
+    "title": "Gene expression analysis for Il13Ra2-positive and IL13Ra2-negative glioma cell lines",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40904"
+  },
+  {
+    "id": "GSE52363",
+    "title": "Expression data from glioblastoma cells after ZFHX4 or CHD4 suppression.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52363"
+  },
+  {
+    "id": "GSE53014",
+    "title": "Gene expression profile of wildtype glioblastoma cell lines and their resistant subclones",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53014"
+  },
+  {
+    "id": "GSE108476",
+    "title": "The REMBRANDT study – a large collection of genomic data from brain cancer patients",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108476",
+    "original_title": "The REMBRANDT study â a large collection of genomic data from brain cancer patients"
+  },
+  {
+    "id": "GSE255972",
+    "title": "The oncolytic adenovirus Delta-24-RGD in combination with ONC201 induces a potent antitumor response in pediatric high-grade and diffuse midline glioma models",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255972"
+  },
+  {
+    "id": "GSE243223",
+    "title": "The oncolytic adenovirus Delta-24-RGD in combination with ONC201 displays a potent antitumor effect in pediatric high-grade glioma models [RNA-seqI]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243223"
+  },
+  {
+    "id": "GSE260516",
+    "title": "The heterogeneous sensitivity of pediatric brain tumors to different oncolytic viruses is predicted by unique gene molecular profiles",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260516"
+  },
+  {
+    "id": "GSE233949",
+    "title": "G207 and PVSRIPO treatment of medulloblastoma and pediatric high grade glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233949"
+  },
+  {
+    "id": "GSE205591",
+    "title": "Genome-wide analysis of circulating tumor DNA methylation profiles in cerebrospinal fluid: a clinical trial of oncolytic virus for glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205591"
+  },
+  {
+    "id": "GSE208634",
+    "title": "Effect of IDH1 mutation induced by doxycycline on gene expression during VSVΔ51 infection in LN-229-TRE-R132H glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208634",
+    "original_title": "Effect of IDH1 mutation induced by doxycycline on gene expression during VSVÎ51 infection in LN-229-TRE-R132H glioblastoma cells"
+  },
+  {
+    "id": "GSE230661",
+    "title": "Uncovering transcriptomic landscape alterations of CAN-2409 in in vitro and in vivo glioma models",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230661"
+  },
+  {
+    "id": "GSE232504",
+    "title": "Effect of Flavivirus infections (Kunjin, Zika, Yellow Fever) on gene expression and alternative splicing in U87 cells.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232504"
+  },
+  {
+    "id": "GSE222895",
+    "title": "Photodynamic oncolytic virus therapy for central nervous system malignancies",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222895"
+  },
+  {
+    "id": "GSE178623",
+    "title": "Microglia regulate Zika virus infection in human developing brain and glioma; Stem Cell transcriptional response to Microglia-Conditioned Media",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178623"
+  },
+  {
+    "id": "GSE178621",
+    "title": "Microglia regulate Zika virus infection in human developing brain and glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178621"
+  },
+  {
+    "id": "GSE164105",
+    "title": "Gene expression in human recurrent glioblastoma before and after inoculation with the oncolytic herpes simplex virus G207",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164105"
+  },
+  {
+    "id": "GSE185029",
+    "title": "Therapeutic activation of virus-specific resident memory T cells within glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185029"
+  },
+  {
+    "id": "GSE111247",
+    "title": "RNA sequencing of LNZ308 glioma cells treated under differential conditions including monotherapies, dual therapy and synergistic triple regimen employing γ-irradiation, temozolomide and oncolytic measles virus.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111247",
+    "original_title": "RNA sequencing of LNZ308 glioma cells treated under differential conditions including monotherapies, dual therapy and synergistic triple regimen employing Î³-irradiation, temozolomide and oncolytic measles virus."
+  },
+  {
+    "id": "GSE254875",
+    "title": "Multidimensional analysis of patient-matched primary and recurrent glioblastoma identifies microglial FCGR1A (CD64) and other FCGRs as contributors of tumor recurrence",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254875"
+  },
+  {
+    "id": "GSE182697",
+    "title": "Transcriptomic study in human glioblastoma multiforme by DNA microarray",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE182697"
+  },
+  {
+    "id": "GSE227756",
+    "title": "NanoString immune profiling of pediatric brain tumors",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227756"
+  },
+  {
+    "id": "GSE252155",
+    "title": "Targeting WNT Signaling for Improved Glioma Immunotherapy [PBT]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252155"
+  },
+  {
+    "id": "GSE119637",
+    "title": "Multi-level characterization of a glioblastoma cell line panel",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119637"
+  },
+  {
+    "id": "GSE133041",
+    "title": "Targetable programs of adult cancer are ontogenically rooted within early cell fate trajectories of human pluripotent state [array]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133041"
+  },
+  {
+    "id": "GSE212067",
+    "title": "Transcriptional profiling of a patient-matched cohort of glioblastoma (IDH-wildtype) for therapeutic target and repurposing drug identification",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212067"
+  },
+  {
+    "id": "GSE207753",
+    "title": "Predictive Biomarkers for the Responsiveness of Recurrent Glioblastomas to Activated Killer Cell Immunotherapy",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207753"
+  },
+  {
+    "id": "GSE223606",
+    "title": "Nanostring analysis of medulloblastoma samples using the PanCancer Immune Profile Nanostring Panel",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223606"
+  },
+  {
+    "id": "GSE186057",
+    "title": "Gene expression comparison between glioblastoma and non-neoplastic brain tissue samples using NanoString nCounter Pan-Cancer Pathways Panel",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186057"
+  },
+  {
+    "id": "GSE178236",
+    "title": "Genome-wide gene expression analysis in 84 neurospheres derived from as many primary glioblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178236"
+  },
+  {
+    "id": "GSE177549",
+    "title": "Custom NanoString Gene Expression Assay for Subtype Identification in Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE177549"
+  },
+  {
+    "id": "GSE142693",
+    "title": "Identification of mode of action for cell-based immunotherapy with ex-vivo expanded and activated autologous killer cells (AKCs) to recurrent glioblastoma (GBM) patients",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142693"
+  },
+  {
+    "id": "GSE122807",
+    "title": "Mesenchymal transition and acquired therapy resistance of glioblastoma cells is connected to astrocyte reactivity (Affymetrix HTA 2.0 data set)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122807"
+  },
+  {
+    "id": "GSE161528",
+    "title": "Human Cerebrospinal Fluid modulates pathways promoting Glioblastoma malignancy",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161528"
+  },
+  {
+    "id": "GSE143386",
+    "title": "Reduced chromatin binding of MYC is a key effect of HDAC inhibition in MYC amplified meduloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143386"
+  },
+  {
+    "id": "GSE150615",
+    "title": "Development of a gene expression-based prognostic signature for IDH wild-type glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150615"
+  },
+  {
+    "id": "GSE150614",
+    "title": "Development of a gene expression-based prognostic signature for IDH wild-type glioblastoma [UCLA]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150614"
+  },
+  {
+    "id": "GSE150612",
+    "title": "Development of a gene expression-based prognostic signature for IDH wild-type glioblastoma [GLARIUS]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150612"
+  },
+  {
+    "id": "GSE150604",
+    "title": "Development of a gene expression-based prognostic signature for IDH wild-type glioblastoma [AVAglio]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150604"
+  },
+  {
+    "id": "GSE149921",
+    "title": "Development of a gene expression-based prognostic signature for IDH wild-type glioblastoma [ATE]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149921"
+  },
+  {
+    "id": "GSE127989",
+    "title": "Transcriptomic changes induced by a new Src Family Kinase Inhibitor and proton radiation in glioblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127989"
+  },
+  {
+    "id": "GSE131465",
+    "title": "Individual Assignment of Adult Diffuse Gliomas into the EM/PM Molecular Subtypes",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131465"
+  },
+  {
+    "id": "GSE118793",
+    "title": "A reference collection of cell line and xenograft models of proneural, classical and mesenchymal GBM",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118793"
+  },
+  {
+    "id": "GSE109403",
+    "title": "Proteogenomic Analysis of Medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109403"
+  },
+  {
+    "id": "GSE83626",
+    "title": "Molecular classification of primary cultures of glioblastoma multiforme",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83626"
+  },
+  {
+    "id": "GSE106959",
+    "title": "Time-course hypoxia incubation (1% O2) of D283-Med medulloblastoma cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106959"
+  },
+  {
+    "id": "GSE101114",
+    "title": "Detailed Longitudinal Sampling of Glioma Stem Cells In Situ Reveals Chr7 Gain and Chr10 Loss As Repeated Events in Primary Tumor Formation and Recurrence",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101114"
+  },
+  {
+    "id": "GSE81473",
+    "title": "Antisecretory Factor Reduces Tumor Pressure and Exhibits Anti-Tumor Activity in Human Glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81473"
+  },
+  {
+    "id": "GSE89399",
+    "title": "Clonal variation in drug and radiation response among glioma-initiating cells is linked to  proneural-mesenchymal transition (HTA 2.0)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89399"
+  },
+  {
+    "id": "GSE84010",
+    "title": "Patients With Proneural Glioblastoma May Derive Overall Survival Benefit From the Addition of Bevacizumab to First-Line Radiotherapy and Temozolomide: Retrospective Analysis of the AVAglio Trial",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84010"
+  },
+  {
+    "id": "GSE48458",
+    "title": "Gene expression changes in response to carmustine treatment in glioma cells with acquired carmustine resistance versus parent cell lines",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48458"
+  },
+  {
+    "id": "GSE81465",
+    "title": "BevR-IgG array in glioblastoma xenografts",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81465"
+  },
+  {
+    "id": "GSE77998",
+    "title": "Regulation of gene expression by the TSPO ligand PK 11195",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77998"
+  },
+  {
+    "id": "GSE75945",
+    "title": "Expression data from glioblastoma stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75945"
+  },
+  {
+    "id": "GSE77043",
+    "title": "Gene expression profile of healthy-donor peripheral monocytes, glioblastoma-patient peripheral monocytes, and glioblastoma-infiltrating myeloid cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77043"
+  },
+  {
+    "id": "GSE72951",
+    "title": "Identification of recurrent GBM patients that may benefit from Bevacizumab and CCNU:  A report from the BELOB trial by the Dutch Neurooncology Group",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72951"
+  },
+  {
+    "id": "GSE43378",
+    "title": "Expression data from glioma patients",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43378"
+  },
+  {
+    "id": "GSE62803",
+    "title": "Relative spatial homogeneity revealed by transcriptional profiling of multi-region medulloblastoma samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62803"
+  },
+  {
+    "id": "GSE62802",
+    "title": "Relative spatial heterogeneity revealed by transcriptional profiling of multi-region high-grade glioma samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62802"
+  },
+  {
+    "id": "GSE50765",
+    "title": "Sox2 signature in SHH medulloblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50765"
+  },
+  {
+    "id": "GSE73066",
+    "title": "Transcriptional profiles of pilocytic astrocytoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73066"
+  },
+  {
+    "id": "GSE74304",
+    "title": "Gene expression data of GBM146 and GBM157 at day0, 7, 30 after serum exposure",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74304"
+  },
+  {
+    "id": "GSE74195",
+    "title": "Differential expression and prognostic significant of SOX genes in pediatric medulloblastoma and ependymoma identified by microarray analysis",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74195"
+  },
+  {
+    "id": "GSE68029",
+    "title": "Glioblastoma stem cell (GSC) clones survived 500uM Temozolomide (TMZ) treatment",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68029"
+  },
+  {
+    "id": "GSE58924",
+    "title": "Aberrant differentiation of glioma stem cells: Implications for therapeutic targeting",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58924"
+  },
+  {
+    "id": "GSE65576",
+    "title": "Identification and molecular characterization of distinct glioblastoma cancer stem cell populations",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65576"
+  },
+  {
+    "id": "GSE60184",
+    "title": "UCSD GBM Data Set",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60184"
+  },
+  {
+    "id": "GSE41033",
+    "title": "Brain glioma stem cells and normal neural stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41033"
+  },
+  {
+    "id": "GSE43911",
+    "title": "Expression and differential expression analysis of astrocytoma patient samples (WHO grades I and III) and primary glioblastoma (WHO grade IV)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43911"
+  },
+  {
+    "id": "GSE279073",
+    "title": "Longitudinal epigenome analysis of IDH-wildtype glioblastomas from initial and recurrent surgical specimens",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279073"
+  },
+  {
+    "id": "GSE270993",
+    "title": "Integrated analyses reveal two molecularly and clinically distinct subtypes of H3 K27M-mutant diffuse midline gliomas with prognostic significance",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270993"
+  },
+  {
+    "id": "GSE261190",
+    "title": "Epigenetic priming induces cancer testis antigens and human endogenous retroviruses in glioma for enhanced T cell responses at single cell resolution (methylation)",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261190"
+  },
+  {
+    "id": "GSE243768",
+    "title": "Multiomic profiling of medulloblastoma reveals subtype-specific targetable alterations at the proteome and N-glycan level [methylation 2]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243768"
+  },
+  {
+    "id": "GSE230770",
+    "title": "Clinicopathological and molecular landscape of 5-year IDH-wild-type glioblastoma survivors: a multicentric retrospective study",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230770"
+  },
+  {
+    "id": "GSE249637",
+    "title": "Phenotypical states modulate sensitivity and transcriptional reprogramming in patient-derived glioblastoma cells in response to temozolomide and radiation therapy.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249637"
+  },
+  {
+    "id": "GSE240704",
+    "title": "A prognostic neural epigenetic signature in high-grade glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240704"
+  },
+  {
+    "id": "GSE213554",
+    "title": "A multidimensional atlas of human glioblastoma-like organoids reveals highly coordinated molecular networks and effective drugs",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213554"
+  },
+  {
+    "id": "GSE248471",
+    "title": "The epigenetic evolution of glioma is determined by the IDH1 mutation status and treatment regimen",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248471"
+  },
+  {
+    "id": "GSE227413",
+    "title": "Mouse modeling of pediatric glioma, MYCN reveals intratumoral heterogeneity including neuronal and oligodendroglial lineage signatures",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227413"
+  },
+  {
+    "id": "GSE210723",
+    "title": "EpiGe: A cytosine methyl-genotyping PCR-based machine-learning tool for rapid classification of medulloblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210723"
+  },
+  {
+    "id": "GSE237103",
+    "title": "Prognostic marker of DNA methylation and NGS sequencing in progressive glioblastoma from the EORTC-26101 trial",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237103"
+  },
+  {
+    "id": "GSE209579",
+    "title": "Early postoperative treatment versus initial observation in CNS WHO grade 2 and 3 oligodendroglioma: clinical outcomes and DNA methylation patterns",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE209579"
+  },
+  {
+    "id": "GSE193196",
+    "title": "The molecular characteristics of low-grade and high-grade areas in desmoplastic infantile astrocytoma / ganglioglioma [methylation array]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193196"
+  },
+  {
+    "id": "GSE182919",
+    "title": "Navigating the hydroxymethylome: experimental biases and quality control tools for the tandem bisulfite and oxidative bisulfite Illumina microarrays",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE182919"
+  },
+  {
+    "id": "GSE111627",
+    "title": "DNA methylome evolution and reprogramming in recurrent glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111627"
+  },
+  {
+    "id": "GSE147391",
+    "title": "Differential DNA methylome between low and high-grade gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147391"
+  },
+  {
+    "id": "GSE143843",
+    "title": "Methylome analyses of three glioblastoma cohorts reveal chemotherapy sensitivity markers within DDR genes",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143843"
+  },
+  {
+    "id": "GSE104723",
+    "title": "High grade glioma methylation analysis using bisulfite and oxidative bisulfite-treatment",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104723"
+  },
+  {
+    "id": "GSE140124",
+    "title": "Epigenome analysis of pediatric bithalamic diffuse gliomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140124"
+  },
+  {
+    "id": "GSE142627",
+    "title": "Methylation Profiling of Medulloblastoma in a Clinical Setting Permits Sub-Classification and Reveals New Outcome Predictions",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142627"
+  },
+  {
+    "id": "GSE131482",
+    "title": "Methylation data from radiation-induced glioma and reference cohort",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131482"
+  },
+  {
+    "id": "GSE109399",
+    "title": "Epigenetic characterization of glioblastoma stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109399"
+  },
+  {
+    "id": "GSE109330",
+    "title": "Chromatin blueprint of glioblastoma stem cells reveals new subtypes with unique drug sensitivities [methylation]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109330"
+  },
+  {
+    "id": "GSE122994",
+    "title": "Relevance of temozolomide for elderly patients with MGMT promoter-methylated malignant astrocytomas outside the RTK I methylation group [HD collective]",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122994"
+  },
+  {
+    "id": "GSE136361",
+    "title": "Isomorphic diffuse glioma is a distinct tumour entity with recurrent gene fusions of MYBL1 or MYB and a benign disease course",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136361"
+  },
+  {
+    "id": "GSE135017",
+    "title": "Epigenome analysis of pediatric glioma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135017"
+  },
+  {
+    "id": "GSE125450",
+    "title": "DNA methylation analysis of astroblastomas",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125450"
+  },
+  {
+    "id": "GSE119776",
+    "title": "CHROMATIN LANDSCAPES REVEAL DEVELOPMENTALLY ENCODED TRANSCRIPTIONAL STATES THAT DEFINE GLIOBLASTOMA",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119776"
+  },
+  {
+    "id": "GSE116298",
+    "title": "Intra-Tumor DNA Methylation Heterogeneity in Glioblastoma; Implications for DNA Methylation-based Classification",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116298"
+  },
+  {
+    "id": "GSE114534",
+    "title": "Genome-wide DNA methylation of survival outliers of glioblastoma",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114534"
+  },
+  {
+    "id": "GSE92469",
+    "title": "Characterizing the epigenome of glioma stem cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92469"
+  },
+  {
+    "id": "GSE104293",
+    "title": "The methylome of DDR genes and benefit from RT or TMZ in IDH mutant low grade glioma treated in EORTC 22033",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104293"
+  },
+  {
+    "id": "GSE103659",
+    "title": "Radiomic subtyping improves disease stratification beyond key molecular, clinical and standard imaging characteristics in patients with glioblastoma.",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103659"
+  },
+  {
+    "id": "GSE89401",
+    "title": "Clonal variation in drug and radiation response among glioma-initiating cells is linked to  proneural-mesenchymal transition",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89401"
+  },
+  {
+    "id": "GSE85539",
+    "title": "Radiogenomics of glioblastoma: Machine-learning based classification of molecular characteristics using multiparametric and multiregional MRI features",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85539"
+  },
+  {
+    "id": "GSE67286",
+    "title": "Establishment of human iPSC-based models for the study and targeting of glioma initiating cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67286"
+  },
+  {
+    "id": "GSE49576",
+    "title": "Methylation data from medulloblastoma tumor samples",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49576"
+  },
+  {
+    "id": "GSE46045",
+    "title": "Synergism between Hedgehog-GLI and EGFR signaling in Hedgehog-responsive human medulloblastoma (Daoy) cells",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46045"
+  },
+  {
+    "id": "GSE121723",
+    "title": "Glioblastoma epigenome profiling identifies SOX10 as a master regulator of molecular tumour subtype",
+    "source_type": "NCBI",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121723"
+  }
+]
