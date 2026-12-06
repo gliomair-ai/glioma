@@ -926,6 +926,7 @@
         let currentGlioma = null; // کنفرانس فعلی انتخاب شده
         let GliomaMessages = {}; // { GliomaId: [messages] }
         let allChats = [];
+        let isGliomaLoading = false;
 
         /* ================================================================
            CORE FUNCTIONS
@@ -1138,12 +1139,18 @@
             GliomaList.forEach(function (Glioma) {
                 const item = document.createElement('div');
                 item.className = 'history-item';
-                if (currentGlioma && currentGlioma.id === Glioma.id) {
+                if (
+                    currentGlioma &&
+                    String(currentGlioma.id).trim() ===
+                    String(Glioma.id).trim()
+                ) {
                     item.classList.add('active');
-                }
+                }                
                 item.dataset.GliomaId = Glioma.id;
 
-                const messageCount = GliomaMessages[Glioma.id] ? GliomaMessages[Glioma.id].length : 0;
+                //const messageCount = GliomaMessages[Glioma.id] ? GliomaMessages[Glioma.id].length : 0;
+                const messageCount =
+                    GliomaMessages[Glioma.id] ?.messages ?.length || 0;
 
                 item.innerHTML = `
                              <div class="history-icon">📚</div>
@@ -1274,7 +1281,7 @@
         /* ================================================================
            SELECT Glioma
         ================================================================ */
-        async function selectGlioma(email, Glioma) {
+        async function selectGlioma_old(email, Glioma) {
             const user = getCurrentUser();
             if (!user) {
                 openModal('login');
@@ -1305,6 +1312,120 @@
             closeMobileSidebar();
         }
 
+
+        async function selectGlioma(email, Glioma) {
+
+            const user = getCurrentUser();
+
+            if (!user) {
+                openModal('login');
+                return;
+            }
+
+            // جلوگیری از تداخل درخواست‌ها
+            if (isProcessing || isGliomaLoading) {
+                showToastMessage('Please wait...');
+                return;
+            }
+
+            const GliomaId = String(Glioma.id ?? '').trim();
+
+            if (!GliomaId) {
+                showToastMessage('Invalid Glioma ID');
+                return;
+            }
+
+            email = user.email;
+
+            isGliomaLoading = true;
+
+            currentGlioma = {
+                ...Glioma,
+                id: GliomaId
+            };
+
+            chatTitle.textContent = Glioma.nameFa || 'Glioma';
+
+            messageInput.disabled = true;
+            sendBtn.disabled = true;
+
+            // حذف پیام‌های لیست قبلی از صفحه
+            messagesArea.innerHTML = '';
+
+            const key = `GliomaMessages_${email}_${GliomaId}`;
+
+            try {
+
+                let cachedData = null;
+
+                // بررسی اعتبار کش
+                try {
+                    cachedData = JSON.parse(
+                        localStorage.getItem(key) || 'null'
+                    );
+                } catch (error) {
+                    localStorage.removeItem(key);
+                }
+
+                // اگر کش معتبر وجود دارد
+                if (
+                    cachedData &&
+                    cachedData.expiresAt > Date.now() &&
+                    Array.isArray(cachedData.messages)
+                ) {
+
+                    loadGliomaMessages(email, GliomaId);
+
+                } else {
+
+                    // حذف کش نامعتبر یا منقضی
+                    localStorage.removeItem(key);
+                    delete GliomaMessages[GliomaId];
+
+                    showLoadingModal(
+                        `Loading ${Glioma.nameFa}...`
+                    );
+
+                    // دریافت فقط پیام‌های همین لیست
+                    const success = await featchGliomaMessages(
+                        email,
+                        GliomaId
+                    );
+
+                    if (!success) {
+                        throw new Error('Unable to load messages.');
+                    }
+                }
+
+                // نمایش فقط تاریخچه لیست انتخاب‌شده
+                renderGliomaMessages(GliomaId);
+                renderGliomaHistory();
+
+                messageInput.disabled = false;
+                sendBtn.disabled = false;
+
+                messageInput.placeholder =
+                    `Ask about ${Glioma.nameFa}...(250 characters)`;
+
+                closeMobileSidebar();
+
+                messageInput.focus();
+
+            } catch (error) {
+
+                console.error('selectGlioma ERROR:', error);
+
+                messagesArea.innerHTML = '';
+
+                showToastMessage('Error loading messages.');
+
+            } finally {
+
+                isGliomaLoading = false;
+
+                hideLoadingModal();
+            }
+        }
         /* ================================================================
            RENDER Glioma MESSAGES
         ================================================================ */
@@ -1631,6 +1752,9 @@
 
         async function sendMessage() {
 
+            if (isGliomaLoading) {
+                return;
+            }
             const user = getCurrentUser();
 
             if (!user) {
@@ -1874,7 +1998,8 @@
             } finally {
 
                 //-------------------------
-                saveGliomaMessages(user.email, currentGlioma.id);
+                //saveGliomaMessages(user.email, currentGlioma.id);
+                saveGliomaMessages(user.email, GliomaId);
                 //-------------------------
                 // ========================================================
                 // 15. پایان Loading
