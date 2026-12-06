@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ConfSync - AI Conference Assistant</title>
+    <title>Glioma - AI Assistant</title>
     <link rel="stylesheet" href="assets/index.css">
     <script src="js/marked.min.js"></script>
     <script src="js/config.js"></script>
@@ -36,12 +36,12 @@
             <!-- header حالا داخل تب Work است -->
             <div class="sidebar-header">
                 <div class="logo-small">
-                    <span class="conf">Conf</span>
-                    <span class="sync">Sync</span>
+                    <span class="conf">Glioma</span>
+                    <span class="sync">Assistant</span>
                 </div>
-                <button class="new-chat-btn" id="newChatBtn" onclick="openCongressModal()">
+                <button class="new-chat-btn" id="newChatBtn" onclick="openGliomaModal()">
                     <span>➕/➖</span>
-                    update Congress List
+                    update Glioma Ref
                 </button>
             </div>
 
@@ -57,24 +57,24 @@
             </div>
 
             <div class="report-list" id="reportList">
-                <div class="report-item" onclick="openReport('Conference_Overview')">
+                <div class="report-item" onclick="openReport('Glioma_Overview')">
                     <div class="report-icon">📊</div>
                     <div class="report-content">
-                        <div class="report-name">Conference Overview</div>
+                        <div class="report-name">Glioma Overview</div>
                     </div>
                 </div>
 
-                <div class="report-item" onclick="openReport('Conference_Activity')">
+                <div class="report-item" onclick="openReport('Glioma_Activity')">
                     <div class="report-icon">📈</div>
                     <div class="report-content">
-                        <div class="report-name">Conference Activity</div>
+                        <div class="report-name">Glioma Activity</div>
                     </div>
                 </div>
 
-                <div class="report-item" onclick="openReport('Conference_Engagement')">
+                <div class="report-item" onclick="openReport('Glioma_Engagement')">
                     <div class="report-icon">👥</div>
                     <div class="report-content">
-                        <div class="report-name">Conference Engagement</div>
+                        <div class="report-name">Glioma Engagement</div>
                     </div>
                 </div>
 
@@ -162,10 +162,10 @@
                     </div>
                 </div>
 
-                <div class="report-item" onclick="openReport('Conference_Insights')">
+                <div class="report-item" onclick="openReport('Glioma_Insights')">
                     <div class="report-icon">🧠</div>
                     <div class="report-content">
-                        <div class="report-name">Conference Insights</div>
+                        <div class="report-name">Glioma Insights</div>
                     </div>
                 </div>
 
@@ -209,13 +209,13 @@
                 </button>
 
                 <span class="title" id="chatTitle" onclick="opensidebarpage()" style="cursor: pointer;">
-                    Please select a conference first...
+                    Please select a Glioma Ref first...
                 </span>
             </div>
             <!-- دکمه‌های قبلی -->
             <div class="input-actions">
                 <div class="action-group">
-                    <span class="conf-badge">🎯 AI Conference Assistant</span>
+                    <span class="conf-badge">🎯 Glioma AI Assistant</span>
                     <button class="modal-trigger-btn" id="modalTriggerBtn" onclick="openQuestionModal()">
                         <svg viewBox="0 0 24 24" width="18" height="18">
                             <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4-3h2v13h-2z" />
@@ -243,7 +243,7 @@
                     margin-bottom:16px;
                 ">
                     <img src="assets/centericon.png"
-                         alt="Confsync Logo"
+                         alt="Glioma Logo"
                          style="width:280px;height:280px;display:block;margin:0 auto 10px;border-radius:50%;" />
                 </div>
                 <h3 style="
@@ -251,13 +251,13 @@
                     font-weight:500;
                     margin-bottom:8px;
                 ">
-                    Welcome to ConfSync
+                    Welcome to Glioma AI Assistant
                 </h3>
                 <p style="
                     font-size:14px;
                     max-width:400px;
                 ">
-                    Ask questions about academic conferences
+                    Ask questions about academic Gliomas
                     and get accurate answers.
                 </p>
                 <p style="
@@ -276,7 +276,7 @@
                 <textarea id="messageInput"
                           rows="1"
                           maxlength="250"
-                          placeholder="Please select a conference first..."
+                          placeholder="Please select a Glioma Ref first..."
                           disabled></textarea>
                 <div class="input-actions">
                     <!--<div class="loading-spinner" id="loadingSpinner" style="display:none;">
@@ -320,7 +320,7 @@
                 id="reportFrame"
                 class="report-frame"
                 src="about:blank"
-                title="ConfSync Report"
+                title="Glioma Report"
                 loading="eager">
             </iframe>
         </div>
@@ -469,14 +469,14 @@
            CONFIGURATION
         ================================================================ */
         const REGISTER_API_URL = CONFIG.REGISTER_API_URL;
-        const ASK_CONGRESS_API_URL = CONFIG.ASK_CONGRESS_API_URL;
+        const ASK_Glioma_API_URL = CONFIG.ASK_GLIOMA_API_URL;
         /* ================================================================
             STORAGE
          ================================================================ */
         const SESSION_KEY =
-            'confsync_session';
+            'glioma_session';
         const CHATS_KEY =
-            'confsync_chats_';
+            'glioma_chats_';
 
 
         function escapeHtml(value) {
@@ -900,7 +900,7 @@
         const registerPasswordConfirm = document.getElementById('registerPasswordConfirm')
         const authSwitch = document.getElementById('authSwitch');
         const phoneGroup = document.getElementById('phoneGroup');
-        /* Conference */
+        /* Glioma */
         /*
         const confSelectorBtn =
             document.getElementById(
@@ -923,8 +923,8 @@
         let isChangePasswordMode = false;
         let isProcessing = false;
         let currentChatId = null;
-        let currentConference = null; // کنفرانس فعلی انتخاب شده
-        let conferenceMessages = {}; // { conferenceId: [messages] }
+        let currentGlioma = null; // کنفرانس فعلی انتخاب شده
+        let GliomaMessages = {}; // { GliomaId: [messages] }
         let allChats = [];
 
         /* ================================================================
@@ -941,7 +941,7 @@
                 !messages ||
                 messages.length === 0
             ) {
-                return 'Please select a conference first...';
+                return 'Please select a Glioma Ref first...';
             }
             const firstMsg =
                 messages.find(
@@ -955,7 +955,7 @@
                     ? text.substring(0, 30) + '...'
                     : text;
             }
-            return 'Please select a conference first...';
+            return 'Please select a Glioma Ref first...';
         }
         function formatTime() {
             return new Date()
@@ -991,7 +991,7 @@
                                     "
                                 >
                              <img src="assets/centericon.png"
-                                  alt="Confsync Logo"
+                                  alt="Glioma Logo"
                                   style="width:280px;height:280px;display:block;margin:0 auto 10px;border-radius:50%;" />
 
                                 </div>
@@ -1002,7 +1002,7 @@
                                         margin-bottom:8px;
                                     "
                                 >
-                                    Welcome to ConfSync
+                                    Welcome to Glioma AI Assistant
                                 </h3>
                                 <p
                                     style="
@@ -1010,7 +1010,7 @@
                                         max-width:400px;
                                     "
                                 >
-                                    Ask questions about academic conferences
+                                    Ask questions about academic Gliomas
                                     and get accurate answers.
                                 </p>
                                 <p
@@ -1100,65 +1100,65 @@
         }
 
         /* ================================================================
-           RENDER CONFERENCE HISTORY (SIDEBAR)
+           RENDER Glioma HISTORY (SIDEBAR)
         ================================================================ */
-        function renderConferenceHistory() {
+        function renderGliomaHistory() {
             const currentUser = getCurrentUser();
             if (!currentUser || !currentUser.email) {
                 historyList.innerHTML = `
                              <div class="history-empty">
-                                 <p>🔒 Please login to see your conferences.</p>
+                                 <p>🔒 Please login to see your Gliomas.</p>
                              </div>
                          `;
                 return;
             }
 
-            const stored = localStorage.getItem(`selectedCongressList_${currentUser.email}`);
-            let congressList = [];
+            const stored = localStorage.getItem(`selectedGliomaList_${currentUser.email}`);
+            let GliomaList = [];
 
             try {
-                congressList = stored ? JSON.parse(stored) : [];
+                GliomaList = stored ? JSON.parse(stored) : [];
             } catch (error) {
-                console.error('Invalid congress data:', error);
-                congressList = [];
+                console.error('Invalid Glioma data:', error);
+                GliomaList = [];
             }
 
             historyList.innerHTML = '';
 
-            if (!Array.isArray(congressList) || congressList.length === 0) {
+            if (!Array.isArray(GliomaList) || GliomaList.length === 0) {
                 historyList.innerHTML = `
                              <div class="history-empty">
-                                 <p>📭 No conferences selected.</p>
-                                 <p style="font-size:13px; margin-top:8px;">Click "Select Conferences" to add.</p>
+                                 <p>📭 No Gliomas selected.</p>
+                                 <p style="font-size:13px; margin-top:8px;">Click "Select Gliomas" to add.</p>
                              </div>
                          `;
                 return;
             }
 
-            congressList.forEach(function (congress) {
+            GliomaList.forEach(function (Glioma) {
                 const item = document.createElement('div');
                 item.className = 'history-item';
-                if (currentConference && currentConference.id === congress.id) {
+                if (currentGlioma && currentGlioma.id === Glioma.id) {
                     item.classList.add('active');
                 }
-                item.dataset.congressId = congress.id;
+                item.dataset.GliomaId = Glioma.id;
 
-                const messageCount = conferenceMessages[congress.id] ? conferenceMessages[congress.id].length : 0;
+                const messageCount = GliomaMessages[Glioma.id] ? GliomaMessages[Glioma.id].length : 0;
 
                 item.innerHTML = `
                              <div class="history-icon">📚</div>
                              <div class="history-content">
-                                 <div class="history-title">${escapeHtml(congress.nameFa)}</div>
+                                 <div class="history-title">${escapeHtml(Glioma.nameFa)}</div>
                                  <div class="history-meta">
-                                     <span>${escapeHtml(congress.yearFa)}</span>
-                                     <span>${escapeHtml(congress.locationFa)}</span>
+                                     <span>${escapeHtml(Glioma.yearFa)}</span>
+                                     <span>${escapeHtml(Glioma.locationFa)}</span>
                                      <span style="color:#8e8ea0; font-size:11px;">💬 ${messageCount}</span>
                                  </div>
                              </div>
                          `;
 
                 item.addEventListener('click', function () {
-                    selectConference(currentUser.email, congress);
+                    selectGlioma(currentUser.email, Glioma);
                 });
 
                 historyList.appendChild(item);
@@ -1166,14 +1166,14 @@
         }
 
         /* ================================================================
-           CACHE FOR ConferenceMessages
+           CACHE FOR GliomaMessages
         ================================================================ */
-        function saveConferenceMessages(email, conferenceId) {
-            const key = `conferenceMessages_${email}_${conferenceId}`;
+        function saveGliomaMessages(email, GliomaId) {
+            const key = `GliomaMessages_${email}_${GliomaId}`;
             const ONE_MONTH = 15 * 24 * 60 * 60 * 1000;
 
             // اطلاعات فعلی کنفرانس
-            const conferenceData = conferenceMessages[conferenceId] || {
+            const GliomaData = GliomaMessages[GliomaId] || {
                 requestId: null,
                 messages: []
             };
@@ -1192,7 +1192,7 @@
                     }
                 } catch (error) {
                     console.error(
-                        "Error reading existing conference messages:",
+                        "Error reading existing Glioma messages:",
                         error
                     );
                 }
@@ -1200,23 +1200,23 @@
 
             // اطلاعاتی که باید ذخیره شود
             const data = {
-                requestId: conferenceData.requestId || null,
-                messages: conferenceData.messages || [],
+                requestId: GliomaData.requestId || null,
+                messages: GliomaData.messages || [],
                 expiresAt: expiresAt
             };
 
             // ذخیره در localStorage
             localStorage.setItem(key, JSON.stringify(data));
 
-            //console.log("Conference messages saved:", data);
+            //console.log("Glioma messages saved:", data);
         }
 
-        function loadConferenceMessages(email, conferenceId) {
-            const key = `conferenceMessages_${email}_${conferenceId}`;
+        function loadGliomaMessages(email, GliomaId) {
+            const key = `GliomaMessages_${email}_${GliomaId}`;
             const saved = localStorage.getItem(key);
             // اگر چیزی ذخیره نشده باشد
             if (!saved) {
-                conferenceMessages[conferenceId] = {
+                GliomaMessages[GliomaId] = {
                     requestId: null,
                     messages: []
                 };
@@ -1234,7 +1234,7 @@
                 ) {
                     localStorage.removeItem(key);
 
-                    conferenceMessages[conferenceId] = {
+                    GliomaMessages[GliomaId] = {
                         requestId: null,
                         messages: []
                     };
@@ -1243,7 +1243,7 @@
                 }
 
                 // بازیابی اطلاعات
-                conferenceMessages[conferenceId] = {
+                GliomaMessages[GliomaId] = {
                     requestId: data.requestId || null,
                     messages: Array.isArray(data.messages)
                         ? data.messages
@@ -1252,73 +1252,73 @@
 
                 /*
                 console.log(
-                    "Conference messages loaded:",
-                    conferenceMessages[conferenceId]
+                    "Glioma messages loaded:",
+                    GliomaMessages[GliomaId]
                 );
                 */
             } catch (error) {
                 console.error(
-                    "Error loading conference messages:",
+                    "Error loading Glioma messages:",
                     error
                 );
 
                 // اگر داده خراب باشد
                 localStorage.removeItem(key);
 
-                conferenceMessages[conferenceId] = {
+                GliomaMessages[GliomaId] = {
                     requestId: null,
                     messages: []
                 };
             }
         }
         /* ================================================================
-           SELECT CONFERENCE
+           SELECT Glioma
         ================================================================ */
-        async function selectConference(email, congress) {
+        async function selectGlioma(email, Glioma) {
             const user = getCurrentUser();
             if (!user) {
                 openModal('login');
                 return;
             }
 
-            currentConference = congress;
-            chatTitle.textContent = congress.nameFa || 'Conference';
+            currentGlioma = Glioma;
+            chatTitle.textContent = Glioma.nameFa || 'Glioma';
 
             // فعال کردن input
             messageInput.disabled = false;
             sendBtn.disabled = false;
-            messageInput.placeholder = `Ask about ${congress.nameFa}...(250 characters)`;
+            messageInput.placeholder = `Ask about ${Glioma.nameFa}...(250 characters)`;
             messageInput.focus();
             // به‌روزرسانی سایدبار
             //==================
-            const key = `conferenceMessages_${email}_${congress.id}`;
+            const key = `GliomaMessages_${email}_${Glioma.id}`;
             const saved = localStorage.getItem(key);
             // اگر چیزی ذخیره نشده باشد
             if (!saved) {
-                await featchconferencebyId(email, congress.id, congress.nameFa)
+                await featchGliomabyId(email, Glioma.id, Glioma.nameFa)
             }
             else {
-                loadConferenceMessages(email, congress.id)
+                loadGliomaMessages(email, Glioma.id)
             }
             //==================
-            renderConferenceMessages(congress.id);
+            renderGliomaMessages(Glioma.id);
             closeMobileSidebar();
         }
 
         /* ================================================================
-           RENDER CONFERENCE MESSAGES
+           RENDER Glioma MESSAGES
         ================================================================ */
 
         // ================================================================
         // تابع دریافت پیام‌ها از سرور
         // ================================================================
-        async function featchConferenceMessages(email, conferenceId) {
+        async function featchGliomaMessages(email, GliomaId) {
             try {
-                //console.log("========== FETCH CONFERENCE MESSAGES ==========");
+                //console.log("========== FETCH Glioma MESSAGES ==========");
                 //console.log("Email:", email);
-                //console.log("Conference ID:", conferenceId);
+                //console.log("Glioma ID:", GliomaId);
 
-                const response = await fetch(ASK_CONGRESS_API_URL, {
+                const response = await fetch(ASK_Glioma_API_URL, {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/x-www-form-urlencoded"
@@ -1326,7 +1326,7 @@
                     body: new URLSearchParams({
                         action: "loadchats",
                         email: email,
-                        congressId: conferenceId
+                        congressId: GliomaId
                     })
                 });
 
@@ -1387,15 +1387,15 @@
                 //console.log(`📊 NORMALIZED MESSAGES: ${messages.length}`);
                 //console.log("📊 ROLES:", messages.map(m => m.role));
 
-                // 🔥 مهم: ذخیره در conferenceMessages
-                conferenceMessages[conferenceId] = {
+                // 🔥 مهم: ذخیره در GliomaMessages
+                GliomaMessages[GliomaId] = {
                     requestId: result.requestId || null,
                     messages: messages
                 };
-                //console.log("✅ conferenceMessages updated:", conferenceMessages[conferenceId]);
+                //console.log("✅ GliomaMessages updated:", GliomaMessages[GliomaId]);
 
                 // ذخیره در localStorage
-                const key = `conferenceMessages_${email}_${conferenceId}`;
+                const key = `GliomaMessages_${email}_${GliomaId}`;
                 const data = {
                     requestId: result.requestId || null,
                     messages: messages,
@@ -1404,7 +1404,7 @@
                 localStorage.setItem(key, JSON.stringify(data));
                 //console.log("💾 Saved to localStorage:", key);
 
-                //console.log("✅ Conference messages fetched and saved successfully!");
+                //console.log("✅ Glioma messages fetched and saved successfully!");
                 return true;
 
             } catch (error) {
@@ -1416,14 +1416,14 @@
         // ================================================================
         // تابع رندر پیام‌ها - اصلاح شده برای نمایش در دو سمت
         // ================================================================
-        function renderConferenceMessages(conferenceId) {
+        function renderGliomaMessages(GliomaId) {
 
-            const conferenceData =
-                conferenceMessages[conferenceId] || {
+            const GliomaData =
+                GliomaMessages[GliomaId] || {
                     messages: []
                 };
 
-            const messages = conferenceData.messages || [];
+            const messages = GliomaData.messages || [];
 
             if (messages.length === 0) {
 
@@ -1440,7 +1440,7 @@
                 ">
                     <div style="font-size:48px; margin-bottom:16px;">
                         <img src="assets/centericon.png"
-                             alt="Confsync Logo"
+                             alt="Glioma Logo"
                              style="width:280px;height:280px;display:block;margin:0 auto 10px;border-radius:50%;" />
                     </div>
 
@@ -1450,16 +1450,16 @@
                         margin-bottom:8px;
                     ">
                         ${escapeHtml(
-                    currentConference
-                        ? currentConference.nameFa
-                        : 'Select a Conference'
+                    currentGlioma
+                        ? currentGlioma.nameFa
+                        : 'Select a Glioma References'
                 )}
                     </h3>
 
                     <p style="font-size:14px; max-width:400px;">
-                        ${currentConference
-                        ? 'Ask your first question about this conference.'
-                        : 'Select a conference from the sidebar to start.'
+                        ${currentGlioma
+                        ? 'Ask your first question about this Glioma.'
+                        : 'Select a Glioma Refernces from the sidebar to start.'
                     }
                     </p>
                 </div>
@@ -1469,9 +1469,9 @@
             }
 
             const confName =
-                currentConference
-                    ? currentConference.nameFa || 'selected conference'
-                    : 'selected conference';
+                currentGlioma
+                    ? currentGlioma.nameFa || 'selected Glioma'
+                    : 'selected Glioma';
 
             let html = '';
 
@@ -1577,8 +1577,22 @@
                     ${marked.parse(message.content || '')}
                 </div>
 
-            </div>
+                ${
+                        message.role === 'assistant' &&
+                            Array.isArray(message.keywords) &&
+                            message.keywords.length > 0
+                            ? `
+                        <div class="msg-keywords">
+                            <strong>KEYWORDS:</strong>
+                            <div class="keywords-text">
+                                ${escapeHtml(message.keywords.join(', '))}
+                            </div>
+                        </div>
+                    `
+                            : ''
+                }
 
+            </div>            
             <div class="msg-footer-outside">
 
                 <span class="msg-time">
@@ -1607,7 +1621,7 @@
         =============================================================== */
 
         /*
-         conference:
+         Glioma:
          id, nameFa, nameEn, topicFa, topicEn, yearFa, typeFa, locationFa, website
          user:
          phoneNumber, emailAddress, pass, userData
@@ -1624,8 +1638,8 @@
                 return;
             }
 
-            if (!currentConference) {
-                alert('Please select a conference first.');
+            if (!currentGlioma) {
+                alert('Please select a Glioma Ref first.');
                 return;
             }
 
@@ -1640,7 +1654,7 @@
                 return;
             }
 
-            const conferenceId = currentConference.id;
+            const GliomaId = currentGlioma.id;
 
             // ============================================================
             // 1. ساخت ID موقت برای پیام کاربر
@@ -1666,8 +1680,8 @@
             // 3. اطمینان از وجود اطلاعات کنفرانس
             // ============================================================
 
-            if (!conferenceMessages[conferenceId]) {
-                conferenceMessages[conferenceId] = {
+            if (!GliomaMessages[GliomaId]) {
+                GliomaMessages[GliomaId] = {
                     messages: []
                 };
             }
@@ -1676,7 +1690,7 @@
             // 4. ذخیره پیام کاربر
             // ============================================================
 
-            conferenceMessages[conferenceId].messages.push(userMessage);
+            GliomaMessages[GliomaId].messages.push(userMessage);
 
             // ============================================================
             // 5. پاک کردن Input
@@ -1701,8 +1715,8 @@
             // 7. نمایش فوری سؤال کاربر
             // ============================================================
 
-            renderConferenceMessages(conferenceId);
-            renderConferenceHistory();
+            renderGliomaMessages(GliomaId);
+            renderGliomaHistory();
 
             try {
 
@@ -1712,7 +1726,7 @@
                 const botResponse = await getAIResponse(
                     text,
                     user,
-                    currentConference
+                    currentGlioma
                 );
                 // ========================================================
                 // TEST RESPONSE
@@ -1723,7 +1737,7 @@
                     requestId: "b136d79e-2101-456f-a549-52f6be1e428e",
 
                     answer:
-                        "<p><strong>Glioma-related session at the 14th Neuro-Science Congress 2025</strong></p>" +
+                        "<p><strong>Glioma-related session at the 14th Neuro-Science Glioma 2025</strong></p>" +
                         "<ul>" +
                         "<li><p><strong>Panel:</strong> <em>Personalized Treatment of Brain Tumors</em></p>" +
                         "<ul>" +
@@ -1754,7 +1768,7 @@
                 // ========================================================
 
                 const messages =
-                    conferenceMessages[conferenceId].messages;
+                    GliomaMessages[GliomaId].messages;
 
                 const userMessageIndex =
                     messages.findIndex(
@@ -1813,7 +1827,9 @@
                     role: 'assistant',
 
                     content: botResponse.answer,
-                    
+
+                    keywords: botResponse.keywords || [],
+
                     time: formatTime()
                 };
 
@@ -1827,8 +1843,8 @@
                 // 14. Render مجدد
                 // ========================================================
 
-                renderConferenceMessages(conferenceId);
-                renderConferenceHistory();
+                renderGliomaMessages(GliomaId);
+                renderGliomaHistory();
 
             } catch (error) {
 
@@ -1848,17 +1864,17 @@
                     time: formatTime()
                 };
 
-                conferenceMessages[conferenceId].messages.push(
+                GliomaMessages[GliomaId].messages.push(
                     errorMessage
                 );
 
-                renderConferenceMessages(conferenceId);
-                renderConferenceHistory();
+                renderGliomaMessages(GliomaId);
+                renderGliomaHistory();
 
             } finally {
 
                 //-------------------------
-                saveConferenceMessages(user.email, currentConference.id);
+                saveGliomaMessages(user.email, currentGlioma.id);
                 //-------------------------
                 // ========================================================
                 // 15. پایان Loading
@@ -1881,66 +1897,80 @@
         AI RESPONSE
         =============================================================== */
         /*
-         conference:
+         Glioma:
          id, groupname, nameFa, nameEn, topicFa, topicEn, yearFa, typeFa, locationFa, website
          user:
          phoneNumber, emailAddress, pass, userData
              userData:
                fullName, university, fieldstudy, degree, researchInterest
         */
-        async function getAIResponse(question, user, conference) {
+        async function getAIResponse(question, user, Glioma) {
+
             try {
-                const response = await fetch(ASK_CONGRESS_API_URL, {
+
+                if (!ASK_Glioma_API_URL) {
+                    throw new Error("ASK_Glioma_API_URL is not configured.");
+                }
+
+                const response = await fetch(ASK_Glioma_API_URL, {
                     method: 'POST',
+
                     headers: {
                         'Content-Type': 'application/x-www-form-urlencoded'
                     },
+
                     body: new URLSearchParams({
                         action: 'requestrag',
                         question: question,
                         user: JSON.stringify(user || {}),
-                        curconference: JSON.stringify(conference || {})
+                        curGlioma: JSON.stringify(Glioma || {})
                     })
                 });
 
-                if (!response.ok) {
-                    throw new Error(`HTTP error: ${response.status}`);
-                }
-
                 const text = await response.text();
 
-                //console.log("HTTP STATUS:", response.status);
-                //console.log("SERVER RESPONSE:", text);
+                if (!response.ok) {
+                    throw new Error(
+                        `HTTP ${response.status}: ${text.substring(0, 300)}`
+                    );
+                }
 
                 if (!text.trim().startsWith("{")) {
                     throw new Error(
-                        "سرور JSON برنگرداند. Response: " +
+                        "Server did not return JSON: " +
                         text.substring(0, 300)
                     );
                 }
 
                 const result = JSON.parse(text);
-                if (result.success === false) {
-                    showChatError(result.error)
-                    throw new Error(result.error || 'Model API Error');
+
+                if (result.success !== true) {
+                    throw new Error(
+                        result.error || "Model API Error"
+                    );
                 }
+
+                if (!result.requestId || !result.answer) {
+                    throw new Error(
+                        "Invalid API response: requestId or answer is missing."
+                    );
+                }
+
                 return {
                     requestId: result.requestId,
                     answer: result.answer,
                     keywords: Array.isArray(result.keywords)
                         ? result.keywords
                         : []
-                };
 
-                //return result.answer || '';
+                };
 
             } catch (error) {
 
                 console.error('Model API Error:', error);
-                showChatError(error)
+                showChatError(error.message);
 
-                return 'خطا در دریافت پاسخ از سیستم هوش مصنوعی: ' +
-                    error.message;
+                throw error;
             }
         }
 
@@ -1987,17 +2017,17 @@
         ================================================================ */
         function login(user) {
             setCurrentUser(user);
-            currentConference = null;
-            conferenceMessages = {};
-            chatTitle.textContent = 'Select a Conference';
+            currentGlioma = null;
+            GliomaMessages = {};
+            chatTitle.textContent = 'Select a Glioma Ref';
             renderSidebarUser();
-            renderConferenceHistory();
-            renderConferenceMessages(null);
+            renderGliomaHistory();
+            renderGliomaMessages(null);
             messageInput.disabled = true;
             sendBtn.disabled = true;
-            messageInput.placeholder = 'Please select a conference first...';
+            messageInput.placeholder = 'Please select a Glioma Ref first...';
             closeModalFunc();
-            loadConferenceHistoryAfterLogin(user);
+            loadGliomaHistoryAfterLogin(user);
         }
         /* ================================================================
            LOGOUT
@@ -2029,7 +2059,7 @@
             window.currentChatId = null;
             // ✅ به‌روزرسانی UI
             if (chatTitle) {
-                chatTitle.textContent = 'Please select a conference first...';
+                chatTitle.textContent = 'Please select a Glioma Ref first...';
             }
             if (typeof renderSidebarUser === 'function') {
                 renderSidebarUser();
@@ -2051,11 +2081,11 @@
             window.location.href = '/?action=login';
         }
         /* ================================================================
-        LOAD CONFERENCE HISTORY AFTER LOGIN
+        LOAD Glioma HISTORY AFTER LOGIN
         ================================================================ */
-        function loadConferenceHistoryAfterLogin(user) {
+        function loadGliomaHistoryAfterLogin(user) {
             if (!user || !user.email) return;
-            renderConferenceHistory();
+            renderGliomaHistory();
         }
         /* ================================================================
            AUTH MODAL / LOGIN / REGISTER / FORGOT PASSWORD
@@ -2426,7 +2456,7 @@
                 } else {
                     const user = await loginUser(emailAddress, pass);
                     showAuthSuccess('✅ Login successful!');
-                    setTimeout(function () { login(user); loadCongressHistoryAfterLogin(user); }, 1000);
+                    setTimeout(function () { login(user); loadGliomaHistoryAfterLogin(user); }, 1000);
                 }
 
                 submitBtn.disabled = false;
@@ -2508,7 +2538,7 @@
             }
         );
         /* ================================================================
-           CONFERENCE DROPDOWN
+           Glioma DROPDOWN
         ================================================================ */
         /*
         confSelectorBtn.addEventListener(
@@ -2554,8 +2584,8 @@
                     );
                 alert(
                     names.length
-                        ? `✅ Selected conferences:\n${names.join(', ')}`
-                        : '⚠️ No conference selected.'
+                        ? `✅ Selected Gliomas:\n${names.join(', ')}`
+                        : '⚠️ No Glioma selected.'
                 );
                 confDropdown.classList.remove(
                     'active'
@@ -2609,13 +2639,13 @@
             closeMobileSidebar
         );
         /* ================================================================
-        FOCUS EVENT - به‌روزرسانی از congress.html
+        FOCUS EVENT - به‌روزرسانی از gliomadb.html
         ================================================================ */
         window.addEventListener('focus', function () {
             const status = localStorage.getItem('statusfocuse') || '';
-            if (status === 'renderCongressHistory') {
+            if (status === 'renderGliomaHistory') {
                 localStorage.setItem('statusfocuse', '');
-                renderConferenceHistory();
+                renderGliomaHistory();
             }
         });
         /* ================================================================
@@ -2625,23 +2655,23 @@
             const user = getCurrentUser();
             if (user) {
                 renderSidebarUser();
-                renderConferenceHistory();
+                renderGliomaHistory();
                 messageInput.disabled = true;
                 sendBtn.disabled = true;
-                messageInput.placeholder = 'Please select a conference first...';
+                messageInput.placeholder = 'Please select a Glioma Ref first...';
                 // بارگذاری پیام‌های ذخیره شده (در صورت وجود)
-                const savedMessages = localStorage.getItem(`conferenceMessages_${user.email}`);
+                const savedMessages = localStorage.getItem(`GliomaMessages_${user.email}`);
                 if (savedMessages) {
                     try {
-                        conferenceMessages = JSON.parse(savedMessages);
+                        GliomaMessages = JSON.parse(savedMessages);
                     } catch (e) {
-                        conferenceMessages = {};
+                        GliomaMessages = {};
                     }
                 }
             } else {
                 renderSidebarUser();
-                renderConferenceHistory();
-                renderConferenceMessages(null);
+                renderGliomaHistory();
+                renderGliomaMessages(null);
                 messageInput.disabled = true;
                 sendBtn.disabled = true;
                 messageInput.placeholder = 'Please login to ask questions...';
@@ -2696,7 +2726,7 @@
         }
 
         //console.log(
-        //    '✅ ConfSync loaded successfully!'
+        //    '✅ Glioma loaded successfully!'
         //);
         //console.log(
         //    '🔐 Authentication: Google Apps Script'
@@ -2705,7 +2735,7 @@
         //    '💾 Chat history: localStorage per user'
         //);
         //=====================================================
-        function openCongressModal() {
+        function openGliomaModal() {
             // نشانه‌گذاری برای تأیید لاگین
             //sessionStorage.setItem('login_verified', 'true');
 
@@ -2719,16 +2749,16 @@
                 return;
             }
 
-            currentConference = null;
-            conferenceMessages = {};
+            currentGlioma = null;
+            GliomaMessages = {};
 
-            const congressPage = window.open('congress.html', '_blank');
+            const GliomaPage = window.open('gliomadb.html', '_blank');
 
-            if (!congressPage) {
+            if (!GliomaPage) {
 
                 //alert('لطفاً باز شدن پنجره‌های popup را در مرورگر خود مجاز کنید.');
 
-                window.location.href = 'congress.html';
+                window.location.href = 'gliomadb.html';
 
             }
         }
@@ -2736,7 +2766,7 @@
         function openQuestionModal() {
 
             /*
-            const key = `conferenceMessages_ghfreza@gmail.com_1`;
+            const key = `GliomaMessages_ghfreza@gmail.com_1`;
             localStorage.removeItem(key);
             return
             */
@@ -2746,30 +2776,30 @@
                 return;
             }
             // باز کردن داشبورد
-            const congressPage = window.open('questions.html', '_blank');
-            if (!congressPage) {
+            const GliomaPage = window.open('questions.html', '_blank');
+            if (!GliomaPage) {
                 //alert('لطفاً باز شدن پنجره‌های popup را در مرورگر خود مجاز کنید.');
                 window.location.href = 'questions.html';
             }
         }
 
 
-        function loadCongressHistoryAfterLogin(user) {
+        function loadGliomaHistoryAfterLogin(user) {
             if (!user || !user.email) {
                 console.log('AfterLogin: Invalid user');
                 return;
             }
 
-            // خواندن از selectedCongressList_ (همانند renderCongressHistory)
-            const stored = localStorage.getItem(`selectedCongressList_${user.email}`);
+            // خواندن از selectedGliomaList_ (همانند renderGliomaHistory)
+            const stored = localStorage.getItem(`selectedGliomaList_${user.email}`);
 
-            let congressList = [];
+            let GliomaList = [];
 
             try {
-                congressList = stored ? JSON.parse(stored) : [];
+                GliomaList = stored ? JSON.parse(stored) : [];
             } catch (error) {
-                console.error('Invalid congress LocalStorage data:', error);
-                congressList = [];
+                console.error('Invalid Glioma LocalStorage data:', error);
+                GliomaList = [];
             }
 
         }
@@ -2781,7 +2811,7 @@
         document.addEventListener(
             'DOMContentLoaded',
             function () {
-                renderConferenceHistory();
+                renderGliomaHistory();
             }
         );
 
@@ -2790,10 +2820,10 @@
             function () {
                 const statusfocuse = localStorage.getItem("statusfocuse") || "";
 
-                if (statusfocuse === "renderCongressHistory") {
+                if (statusfocuse === "renderGliomaHistory") {
                     localStorage.setItem("statusfocuse", "");
                     //console.log('focus');
-                    renderConferenceHistory();
+                    renderGliomaHistory();
                 }
                 else if (statusfocuse === "openQuestionModal") {
                     localStorage.setItem("statusfocuse", "");
@@ -3009,7 +3039,7 @@
         //==========================================================
 
         // ============================================================
-        // FEATCH ALL CONFERENCE DATA BY ID
+        // FEATCH ALL Glioma DATA BY ID
         // ============================================================
 
 
@@ -3119,21 +3149,21 @@
         // تابع اصلی دریافت کنفرانس با Modal
         // ================================================================
 
-        async function featchconferencebyId(email, conferenceId, conferencecap) {
-            const key = `conferenceMessages_${email}_${conferenceId}`;
+        async function featchGliomabyId(email, GliomaId, Gliomacap) {
+            const key = `GliomaMessages_${email}_${GliomaId}`;
 
             // نمایش Modal بارگذاری
-            showLoadingModal(`در حال دریافت اطلاعات  ${conferencecap}...`);
+            showLoadingModal(`در حال دریافت اطلاعات  ${Gliomacap}...`);
 
             try {
                 // 1. پاک کردن کش
                 localStorage.removeItem(key);
-                delete conferenceMessages[conferenceId];
+                delete GliomaMessages[GliomaId];
                 //console.log('🗑️ کش پاک شد');
 
                 // 2. دریافت از سرور
                 //console.log('📡 دریافت از سرور...');
-                const success = await featchConferenceMessages(email, conferenceId);
+                const success = await featchGliomaMessages(email, GliomaId);
 
                 if (!success) {
                     //console.error('❌خطای دریافت از سرور');
@@ -3142,30 +3172,30 @@
                     return;
                 }
 
-                // 3. بررسی conferenceMessages
-                //console.log('📦 conferenceMessages:', conferenceMessages[conferenceId]);
+                // 3. بررسی GliomaMessages
+                //console.log('📦 GliomaMessages:', GliomaMessages[GliomaId]);
 
-                // 4. تنظیم currentConference
-                if (!currentConference) {
-                    const stored = localStorage.getItem(`selectedCongressList_${email}`);
+                // 4. تنظیم currentGlioma
+                if (!currentGlioma) {
+                    const stored = localStorage.getItem(`selectedGliomaList_${email}`);
                     if (stored) {
-                        const congressList = JSON.parse(stored);
-                        if (congressList && congressList.length > 0) {
-                            currentConference = congressList[0];
-                            chatTitle.textContent = currentConference.nameFa || 'Conference';
+                        const GliomaList = JSON.parse(stored);
+                        if (GliomaList && GliomaList.length > 0) {
+                            currentGlioma = GliomaList[0];
+                            chatTitle.textContent = currentGlioma.nameFa || 'Glioma';
                         }
                     }
                 }
 
                 // 5. رندر پیام‌ها
                 //console.log('🔄 رندر پیام‌ها...');
-                //renderConferenceMessages(conferenceId);
+                //renderGliomaMessages(GliomaId);
 
                 // فعال کردن input
                 messageInput.disabled = false;
                 sendBtn.disabled = false;
-                if (currentConference) {
-                    messageInput.placeholder = `Ask about ${currentConference.nameFa}...(250 characters)`;
+                if (currentGlioma) {
+                    messageInput.placeholder = `Ask about ${currentGlioma.nameFa}...(250 characters)`;
                 }
 
                 // مخفی کردن Modal بعد از اتمام
@@ -3233,14 +3263,14 @@
         const REPORT_DEFAULT_PAGE = REPORT_URL;        
         const REPORT_PAGES = Object.freeze({
 
-            Conference_Overview:
-                REPORT_URL + '?report=conference-overview',
+            Glioma_Overview:
+                REPORT_URL + '?report=Glioma-overview',
 
-            Conference_Activity:
-                REPORT_URL + '?report=conference-activity',
+            Glioma_Activity:
+                REPORT_URL + '?report=Glioma-activity',
 
-            Conference_Engagement:
-                REPORT_URL + '?report=conference-engagement',
+            Glioma_Engagement:
+                REPORT_URL + '?report=Glioma-engagement',
 
             Researcher_Activity:
                 REPORT_URL + '?report=researcher-activity',
@@ -3278,8 +3308,8 @@
             Research_Gap_Analysis:
                 REPORT_URL + '?report=research-gaps',
 
-            Conference_Insights:
-                REPORT_URL + '?report=conference-insights'
+            Glioma_Insights:
+                REPORT_URL + '?report=Glioma-insights'
 
         });
 
@@ -3455,7 +3485,7 @@
                 switchMainView('work');
             }
 
-            localStorage.setItem('confsync_active_sidebar_tab', tabId);
+            localStorage.setItem('glioma_active_sidebar_tab', tabId);
         }
 
         function createReportUrl(
