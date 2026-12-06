@@ -1424,6 +1424,17 @@
                 isGliomaLoading = false;
 
                 hideLoadingModal();
+
+                if (currentGlioma && !isProcessing) {
+
+                    messageInput.disabled = false;
+                    sendBtn.disabled = false;
+
+                    messageInput.placeholder =
+                        `Ask about ${currentGlioma.nameFa}...(250 characters)`;
+
+                    messageInput.focus();
+                }
             }
         }
         /* ================================================================
