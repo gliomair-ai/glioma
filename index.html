@@ -222,6 +222,17 @@
                         </svg>
                         <span class="btn-text">Scientific Library</span>
                     </button>
+                    <button class="modal-trigger-btn"
+                            id="contributeBtn"
+                            onclick="openContributeModal()">
+                        <svg viewBox="0 0 24 24"
+                             width="18"
+                             height="18"
+                             fill="currentColor">
+                            <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z" />
+                        </svg>
+                        <span class="btn-text">Contribute Research</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -470,6 +481,7 @@
         ================================================================ */
         const REGISTER_API_URL = CONFIG.REGISTER_API_URL;
         const ASK_Glioma_API_URL = CONFIG.ASK_GLIOMA_API_URL;
+        const CONTRIBUTE_API_URL = CONFIG.CONTRIBUTE_API_URL;
         /* ================================================================
             STORAGE
          ================================================================ */
@@ -2898,6 +2910,16 @@
                 window.location.href = 'gliomadb.html';
 
             }
+        }
+
+        function openContributeModal() {
+
+            window.open(
+                CONTRIBUTE_API_URL,
+                '_blank',
+                'noopener,noreferrer'
+            );
+
         }
 
         function openReferencesModal() {
