@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Select References | ConfSync</title>
+    <title>Select References | Glioma</title>
     <link rel="stylesheet" href="assets/congress.css">
     <script src="js/config.js"></script>
     <style>
@@ -1510,7 +1510,7 @@
 
         function loadUserReferencesFromLocalStorage(user) {
             try {
-                const storedIds = localStorage.getItem(`selectedCongressIds_${user.email}`);
+                const storedIds = localStorage.getItem(`selectedGliomaIds_${user.email}`);
                 if (storedIds) {
                     const ids = JSON.parse(storedIds);
                     savedCongressIds = new Set(ids.map(id => String(id)));
@@ -1780,8 +1780,8 @@
                         website: congress.website || ''
                     }));
 
-                localStorage.setItem(`selectedCongressIds_${currentUser.email}`, JSON.stringify(congressIds));
-                localStorage.setItem(`selectedCongressList_${currentUser.email}`, JSON.stringify(selectedCongressList));
+                localStorage.setItem(`selectedGliomaIds_${currentUser.email}`, JSON.stringify(congressIds));
+                localStorage.setItem(`selectedGliomaList_${currentUser.email}`, JSON.stringify(selectedCongressList));
                 localStorage.setItem('statusfocuse', 'renderCongressHistory');
 
                 showSaveMessageTiming('References saved successfully.', 'success');
@@ -1898,7 +1898,7 @@
         function initializeCongressPage() {
             const currentUser = getCurrentUser();
             if (currentUser && currentUser.email) {
-                const storedData = localStorage.getItem(`selectedCongressList_${currentUser.email}`);
+                const storedData = localStorage.getItem(`selectedGliomaList_${currentUser.email}`);
                 if (storedData) {
                     try {
                         const congressList = JSON.parse(storedData);
