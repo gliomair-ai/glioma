@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr">
 
 <head>
@@ -154,7 +154,7 @@
             }
 
         /* ================================================================
-           FILTERS - Highlighted Year Select
+           FILTERS - Highlighted Source Type Select
         ================================================================ */
         .filter-card {
             padding: 8px 14px !important;
@@ -1233,13 +1233,13 @@
 
 
         <!-- ============================================================
-             FILTERS - Highlighted Year Select
+             FILTERS - Highlighted Source Type Select
         ============================================================= -->
         <div class="filter-card">
-            <!-- Row 1: Year + Update + Save -->
+            <!-- Row 1: Source Type + Update + Save -->
             <div class="filter-row filter-row-first">
-                <label for="yearSelect">📅 Congress Year</label>
-                <select id="yearSelect">
+                <label for="sourceTypeSelect">📚 Source Type</label>
+                <select id="sourceTypeSelect">
                     <option value="">Loading...</option>
                 </select>
                 <button type="button" id="lastUpdatedBtn" class="btn-update" onclick="UpdatedCongress()">
@@ -1266,7 +1266,7 @@
 
             <div class="table-header">
                 <div class="title-section">
-                    <strong>📚 Congress List</strong>
+                    <strong>📚 Reference List</strong>
                     <span class="count-badge" id="resultCount">0 results</span>
                 </div>
                 <label class="select-all-wrapper" id="selectAllContainer" style="display:none;">
@@ -1288,7 +1288,7 @@
                 <div class="state-container" id="emptyState">
                     <span class="state-icon">📭</span>
                     <div class="state-title" id="emptyTitle">No References found</div>
-                    <div class="state-desc" id="emptyMessage">Please select a year</div>
+                    <div class="state-desc" id="emptyMessage">No References found</div>
                 </div>
 
                 <!-- Error -->
@@ -1303,9 +1303,9 @@
                     <thead>
                         <tr>
                             <th class="checkbox-cell">Select</th>
-                            <th>Congress Name</th>
+                            <th>Reference Name</th>
                             <th>Topic</th>
-                            <th>Type</th>
+                            <th>Source Type</th>
                             <th>Location</th>
                             <th>Website</th>
                         </tr>
@@ -1351,12 +1351,14 @@
         let selectedCongressIds = new Set();
         let savedCongressIds = new Set();
         let isSaving = false;
+        let isLoadingReferences = false;
 
         /* ================================================================
            DOM
         ================================================================ */
-        const yearSelect = document.getElementById('yearSelect');
+        const sourceTypeSelect = document.getElementById('sourceTypeSelect');
         const searchInput = document.getElementById('searchInput');
+        const updateButton = document.getElementById('lastUpdatedBtn');
         const table = document.getElementById('congressTable');
         const tableBody = document.getElementById('congressTableBody');
         const selectAll = document.getElementById('selectAll');
@@ -1397,64 +1399,66 @@
            LOAD ALL References
         ================================================================ */
         function UpdatedCongress() {
+            if (isLoadingReferences || isSaving) return;
             localStorage.removeItem('allReferences');
             loadAllReferences();
-            ischangeed_References = true;
         }
 
         async function loadAllReferences() {
+            if (isLoadingReferences || isSaving) return;
+            isLoadingReferences = true;
+            const previousType = sourceTypeSelect.value;
+            const preserveSelection = ischangeed_References;
+            const controls = [sourceTypeSelect, searchInput, updateButton,
+                saveButton, saveButtonTop, cancelButton];
+            controls.forEach(control => control.disabled = true);
             showLoading();
             try {
+                let fromCache = false;
                 const storedData = localStorage.getItem('allReferences');
                 if (storedData) {
                     try {
                         const localReferences = JSON.parse(storedData);
                         if (Array.isArray(localReferences) && localReferences.length > 0) {
                             References = localReferences;
-                            buildYearList();
-                            const currentUser = getCurrentUser();
-                            if (currentUser && currentUser.email) {
-                                await loadUserReferencesFromLocalStorage(currentUser);
-                            }
-                            hideLoading();
-                            if (References.length > 0) {
-                                const years = [...new Set(References.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
-                                if (years.length > 0) {
-                                    yearSelect.value = years[0];
-                                    filterByYear();
-                                }
-                                updateSelectedCount();
-                                //console.log('✅ Loaded all References from localStorage successfully');
-                                return;
-                            }
+                            fromCache = true;
                         }
                     } catch (error) {
                         console.warn('Error reading from localStorage, falling back to API:', error);
                     }
                 }
 
-                References = await apiRequest('listAllCongresses');
-                if (!Array.isArray(References)) {
-                    References = [];
+                if (!fromCache) {
+                    References = await apiRequest('listAllCongresses');
+                    if (!Array.isArray(References)) References = [];
+                    if (References.length > 0) {
+                        localStorage.setItem('allReferences', JSON.stringify(References));
+                    }
                 }
-                if (References.length > 0) {
-                    localStorage.setItem('allReferences', JSON.stringify(References));
-                    //console.log('✅ All References saved to localStorage');
-                }
-                buildYearList();
+
+                // Restore selections before exposing the filter and table.
                 const currentUser = getCurrentUser();
-                if (currentUser && currentUser.email) {
-                    await loadUserReferences();
+                if (!preserveSelection && currentUser && currentUser.email) {
+                    if (fromCache && localStorage.getItem(`selectedGliomaIds_${currentUser.email}`) !== null) {
+                        loadUserReferencesFromLocalStorage(currentUser);
+                    } else {
+                        await loadUserReferences();
+                    }
                 }
+
+                buildSourceTypeList(previousType);
                 hideLoading();
                 if (References.length === 0) {
                     showEmpty('No References registered in the system');
-                    return;
+                } else {
+                    filterBySourceType();
                 }
-                showEmpty('Please select a year');
                 updateSelectedCount();
             } catch (error) {
                 showError(error.message);
+            } finally {
+                isLoadingReferences = false;
+                controls.forEach(control => control.disabled = false);
             }
         }
 
@@ -1473,41 +1477,6 @@
             }
         }
 
-        function loadAllReferences_FromLocalStorage() {
-            const currentUser = getCurrentUser();
-            if (!currentUser || !currentUser.email) {
-                //console.log('User not logged in');
-                showEmpty('Please login first');
-                return false;
-            }
-            const storedData = localStorage.getItem('allReferences');
-            let congressList = [];
-            try {
-                congressList = storedData ? JSON.parse(storedData) : [];
-                //console.log('Loaded References from localStorage:', congressList);
-            } catch (error) {
-                console.error('Error parsing congress data from localStorage:', error);
-                congressList = [];
-            }
-            if (!Array.isArray(congressList) || congressList.length === 0) {
-                showEmpty('No References found in localStorage');
-                return false;
-            }
-            References = congressList;
-            buildYearList();
-            loadUserReferencesFromLocalStorage(currentUser);
-            hideLoading();
-            //console.log(`✅ ${References.length} congress(es) loaded from localStorage`);
-            if (References.length > 0) {
-                const years = [...new Set(References.map(c => String(c.yearFa || '').trim()).filter(y => y !== ''))];
-                if (years.length > 0) {
-                    yearSelect.value = years[0];
-                    filterByYear();
-                }
-            }
-            return true;
-        }
-
         function loadUserReferencesFromLocalStorage(user) {
             try {
                 const storedIds = localStorage.getItem(`selectedGliomaIds_${user.email}`);
@@ -1524,73 +1493,63 @@
         }
 
         /* ================================================================
-           BUILD YEARS
+           BUILD SOURCE TYPES
         ================================================================ */
-        function buildYearList() {
-            const years = [...new Set(
-                References
-                    .map(congress => String(congress.yearFa || '').trim())
-                    .filter(year => year !== '')
-            )];
-            years.sort((a, b) => Number(b) - Number(a));
-            yearSelect.innerHTML = '';
+        function getReferenceType(congress) {
+            return String(congress.typeEn ?? '').trim() ||
+                   String(congress.typeFa ?? '').trim();
+        }
+
+        function getReferenceTypeKey(congress) {
+            return getReferenceType(congress).toLowerCase();
+        }
+
+        function buildSourceTypeList(previousType = '') {
+            const types = [...new Set(
+                References.map(getReferenceTypeKey).filter(Boolean)
+            )].sort((a, b) => a.localeCompare(b));
+
+            sourceTypeSelect.innerHTML = '';
             const defaultOption = document.createElement('option');
             defaultOption.value = '';
-            defaultOption.textContent = 'Select Year';
-            yearSelect.appendChild(defaultOption);
-            years.forEach(function (year) {
+            defaultOption.textContent = 'All Sources';
+            sourceTypeSelect.appendChild(defaultOption);
+
+            types.forEach(function (type) {
                 const option = document.createElement('option');
-                option.value = year;
-                option.textContent = year;
-                yearSelect.appendChild(option);
+                option.value = type;
+                option.textContent = type;
+                sourceTypeSelect.appendChild(option);
             });
+
+            sourceTypeSelect.value = types.includes(previousType) ? previousType : '';
         }
 
         /* ================================================================
-           FILTER BY YEAR
+           FILTER BY SOURCE TYPE
         ================================================================ */
-        function filterByYear() {
-            const year = yearSelect.value;
+        function filterBySourceType() {
             searchInput.value = '';
-            if (!year) {
-                filteredReferences = [];
-                showEmpty('Please select a year');
-                return;
-            }
-            filteredReferences = References.filter(function (congress) {
-                return String(congress.yearFa || '').trim() === String(year).trim();
-            });
-            renderReferences(filteredReferences);
+            filterReferences();
         }
 
         /* ================================================================
            SEARCH
         ================================================================ */
         function filterReferences() {
-            const year = yearSelect.value;
-            if (!year) {
-                showEmpty('Please select a year first');
-                return;
-            }
+            const type = sourceTypeSelect.value;
             const query = searchInput.value.trim().toLowerCase();
-            const yearReferences = References.filter(function (congress) {
-                return String(congress.yearFa || '').trim() === String(year).trim();
+
+            filteredReferences = References.filter(function (congress) {
+                if (type && getReferenceTypeKey(congress) !== type) return false;
+                if (!query) return true;
+
+                return [congress.groupname, congress.nameFa, congress.nameEn,
+                    congress.topicFa, congress.topicEn, congress.typeFa,
+                    congress.typeEn, congress.locationFa, congress.locationEn]
+                    .some(value => String(value ?? '').toLowerCase().includes(query));
             });
-            if (!query) {
-                filteredReferences = [...yearReferences];
-            } else {
-                filteredReferences = yearReferences.filter(function (congress) {
-                    return (
-                        String(congress.groupname || '').toLowerCase().includes(query) ||
-                        String(congress.nameFa || '').toLowerCase().includes(query) ||
-                        String(congress.nameEn || '').toLowerCase().includes(query) ||
-                        String(congress.topicFa || '').toLowerCase().includes(query) ||
-                        String(congress.topicEn || '').toLowerCase().includes(query) ||
-                        String(congress.typeFa || '').toLowerCase().includes(query) ||
-                        String(congress.locationFa || '').toLowerCase().includes(query)
-                    );
-                });
-            }
+
             renderReferences(filteredReferences);
         }
 
@@ -1636,7 +1595,7 @@
                 const typeCell = document.createElement('td');
                 const typeSpan = document.createElement('span');
                 typeSpan.className = 'congress-type';
-                typeSpan.textContent = congress.typeFa || '-';
+                typeSpan.textContent = getReferenceType(congress) || '-';
                 typeCell.appendChild(typeSpan);
 
                 const locationCell = document.createElement('td');
@@ -1687,6 +1646,7 @@
            SELECT ALL
         ================================================================ */
         function toggleSelectAll() {
+            ischangeed_References = true;
             const checkboxes = document.querySelectorAll('.congress-checkbox');
             checkboxes.forEach(function (checkbox) {
                 const id = String(checkbox.value);
@@ -1742,7 +1702,7 @@
                 showSaveMessageTiming('Please login first', 'error');
                 return;
             }
-            if (isSaving) return;
+            if (isSaving || isLoadingReferences) return;
             isSaving = true;
             saveButton.disabled = true;
             saveButtonTop.disabled = true;
@@ -1776,6 +1736,7 @@
                         topicEn: congress.topicEn || '',
                         yearFa: congress.yearFa || '',
                         typeFa: congress.typeFa || '',
+                        typeEn: congress.typeEn || '',
                         locationFa: congress.locationFa || '',
                         website: congress.website || ''
                     }));
@@ -1804,12 +1765,9 @@
         ================================================================ */
         function cancelSelection() {
             selectedCongressIds = new Set(savedCongressIds);
+            ischangeed_References = false;
             updateSelectedCount();
-            if (yearSelect.value) {
-                filterReferences();
-            } else {
-                showEmpty('Please select a year');
-            }
+            filterReferences();
             showSaveMessageTiming('Changes cancelled.', '');
         }
 
@@ -1885,7 +1843,7 @@
         /* ================================================================
            EVENTS
         ================================================================ */
-        yearSelect.addEventListener('change', filterByYear);
+        sourceTypeSelect.addEventListener('change', filterBySourceType);
         searchInput.addEventListener('input', filterReferences);
         selectAll.addEventListener('change', toggleSelectAll);
         saveButton.addEventListener('click', saveSelection);
@@ -1896,21 +1854,6 @@
            INITIALIZE
         ================================================================ */
         function initializeCongressPage() {
-            const currentUser = getCurrentUser();
-            if (currentUser && currentUser.email) {
-                const storedData = localStorage.getItem(`selectedGliomaList_${currentUser.email}`);
-                if (storedData) {
-                    try {
-                        const congressList = JSON.parse(storedData);
-                        if (Array.isArray(congressList) && congressList.length > 0) {
-                            loadAllReferences_FromLocalStorage();
-                            return;
-                        }
-                    } catch (error) {
-                        console.warn('Error checking localStorage:', error);
-                    }
-                }
-            }
             loadAllReferences();
         }
 
@@ -1925,7 +1868,7 @@
             return Array.from(selectedCongressIds);
         };
         window.loadAllReferences = loadAllReferences;
-        window.filterByYear = filterByYear;
+        window.filterBySourceType = filterBySourceType;
         window.saveSelection = saveSelection;
         window.cancelSelection = cancelSelection;
 
